@@ -2,10 +2,18 @@
 
 Everything deterministic (fetching, 24h freshness filtering, untrusted-output
 validation, HTML rendering) stays in fetch.py and render.py. This file handles
-only the judgment steps:
+only the judgment step in a SINGLE structured Gemini call:
 
-  1. Group numbered headlines into 4 to 7 themes (Pakistan-relevant first).
-  2. Write a grounded summary and an optional historical Precedent per theme.
+  - Group all numbered headlines into 4 to 7 themes (Pakistan-relevant first).
+  - Write a grounded 3 to 5 sentence summary per theme.
+  - Judge whether a genuine historical Precedent exists (at most 2 to 3 themes).
+
+Why 1 call instead of 8 sequential calls:
+  1. Uses 1/8th of the shared free-tier Gemini daily quota.
+  2. Finishes in ~30 to 60 seconds instead of 15+ minutes under high demand.
+  3. Seeing all themes together lets the model enforce the Precedent ceiling
+     (most themes get null, never forcing a parallel).
+  4. render.py still distrusts the JSON output and verifies every item index.
 
 Usage:  python generate.py items.json themes.json
 """
@@ -26,56 +34,55 @@ DEFAULT_MODELS = [
     "gemini-3-flash-preview",
     "gemini-2.5-flash",
 ]
+REQUEST_TIMEOUT_MS = 120_000
 NL = "\n"
 
-GROUPING_RULES = """You are organising a daily world-affairs brief for one reader:
+BRIEF_RULES = """You write a daily world-and-Pakistan-affairs brief for one reader:
 a Pakistani International Relations student who wants to understand what is
 happening and why it matters, with particular interest in Pakistan, South Asia,
 and the wider forces behind events.
 
-Group the numbered headlines into 4 to 7 themes. A theme is a story or a force,
-not a continent - "Ukraine and European security" beats "Europe".
+Given the numbered news items (each with source, headline, and short summary):
 
-RULES:
-- Use ONLY the numbers given. Never invent a number.
-- Every number must appear in exactly one theme.
-- Put genuinely trivial items (sport, celebrity, local crime, lifestyle) in a
-  final theme called "Also today", rather than forcing them somewhere.
-- Order the themes by what matters most to this reader, Pakistan-relevant first
-  where the story warrants it - not by how many items each theme has.
-- Keep theme names crisp, specific, and literal.
+1. GROUP all items into 4 to 7 themes.
+   - A theme is a story or force, not a continent ("Iran nuclear standoff" beats "Middle East").
+   - Use ONLY the item numbers given. Never invent a number.
+   - Every number from 0 to N-1 MUST appear in exactly one theme.
+   - Put genuinely trivial items (sport, celebrity, local crime, lifestyle) in a
+     final theme called "Also today".
+   - Order themes by what matters most to this reader, Pakistan-relevant first
+     where the story warrants it.
 
-Reply ONLY as valid JSON:
-{"themes": [{"name": "...", "why_it_matters": "one clear sentence", "items": [0, 3]}]}"""
-
-WRITER_RULES = """You write one section of a daily world-affairs brief for a
-Pakistani International Relations student. He wants to understand what happened
-and why it matters - not every detail, and never filler.
-
-Return TWO separate JSON fields:
-
-1. "summary" - 3 to 5 sentences, built ONLY from the headlines and feed
-   summaries given to you. State what happened and what follows from it.
-   Never add a fact, number, or name that is not in the items.
-   Plain, direct sentences. No hype, no "in a significant development".
-   Do NOT use em dashes.
-
-2. "pattern" - a historical or structural echo, IF a genuinely strong one exists.
-   Name the specific period or event you mean, and say in one or two sentences
-   how it rhymes with today.
+2. WRITE two separate fields for each theme:
+   - "why_it_matters": one crisp sentence explaining why this matters today.
+   - "summary": 3 to 5 plain, direct sentences built ONLY from the headlines and
+     summaries assigned to that theme. Never add a fact, number, or name that is
+     not in the provided items. No hype, no filler, no em dashes.
+   - "pattern": a historical or structural echo, ONLY IF a genuinely strong one
+     exists. Name the specific period or event and explain in 1 to 2 sentences
+     how it rhymes with today.
 
    STRICT RULES FOR "pattern":
-   - This is your own knowledge. It has NO source and the reader is told so.
+   - This is unverified interpretation and the reader is told so.
    - Test: would this parallel survive repeating to an International Relations
      professor without embarrassment? If not, return null.
-   - Do NOT invent precise dates, figures, or quotations. If unsure of a number,
-     leave it out and describe the structural parallel instead.
-   - Most days, at least half of themes have NO genuine precedent worth naming.
-     Return null when there is no strong echo. Never force a comparison.
-   - If the theme is "Also today", ALWAYS return null.
+   - Do NOT invent precise dates, figures, or quotes.
+   - Return a pattern for AT MOST 2 to 3 themes in the entire brief. Most themes
+     MUST have pattern = null. Never force a comparison.
+   - For "Also today", ALWAYS set "pattern": null.
 
-Reply ONLY as valid JSON:
-{"summary": "...", "pattern": "..." or null}"""
+Reply ONLY as valid JSON matching this exact schema:
+{
+  "themes": [
+    {
+      "name": "...",
+      "why_it_matters": "...",
+      "items": [0, 3],
+      "summary": "...",
+      "pattern": "..." or null
+    }
+  ]
+}"""
 
 
 def model_candidates():
@@ -94,13 +101,14 @@ def is_model_not_found(error):
     return "404" in text or "not_found" in text or "not found" in text or "is not supported" in text
 
 
-def is_permanent_error(error):
+def is_overloaded(error):
     text = str(error).lower()
-    if "api_key_invalid" in text or "api key not valid" in text or "401" in text or "403" in text:
-        return True
-    if "limit: 0" in text or "billing" in text:
-        return True
-    return False
+    return "503" in text or "unavailable" in text or "429" in text or "resource_exhausted" in text or "overloaded" in text
+
+
+def is_auth_error(error):
+    text = str(error).lower()
+    return "api_key_invalid" in text or "api key not valid" in text or "401" in text or "403" in text
 
 
 def strip_code_fences(text):
@@ -115,19 +123,30 @@ def strip_code_fences(text):
     return cleaned
 
 
-def call_gemini_json(client, models, system_prompt, user_prompt, temperature):
-    """Call Gemini expecting JSON. Falls back across models only on 404."""
+def build_prompt(items):
+    lines = [f"TOTAL ITEMS: {len(items)} (indices 0 through {len(items) - 1})", ""]
+    for i, item in enumerate(items):
+        lines.append(f"{i}. [{item['source']}] {item['title']}")
+        summary = (item.get("summary") or "").strip()
+        if summary:
+            lines.append("   " + summary[:240])
+    return NL.join(lines)
+
+
+def generate_brief(client, models, items):
+    user_prompt = build_prompt(items)
     last_error = None
 
     for model in models:
-        for attempt in range(1, 4):
+        for attempt in range(1, 3):
             try:
+                logging.info("Calling %s (attempt %d/2) for %d items...", model, attempt, len(items))
                 response = client.models.generate_content(
                     model=model,
                     contents=user_prompt,
                     config=types.GenerateContentConfig(
-                        system_instruction=system_prompt,
-                        temperature=temperature,
+                        system_instruction=BRIEF_RULES,
+                        temperature=0.25,
                         response_mime_type="application/json",
                     ),
                 )
@@ -135,76 +154,55 @@ def call_gemini_json(client, models, system_prompt, user_prompt, temperature):
                 if not raw:
                     raise ValueError("Gemini returned an empty response body")
                 parsed = json.loads(raw)
-                return parsed, model
+                themes = parsed if isinstance(parsed, list) else parsed.get("themes")
+                if not isinstance(themes, list) or not themes:
+                    raise ValueError("Missing non-empty 'themes' list in JSON output")
+                return themes, model
             except json.JSONDecodeError as error:
                 last_error = error
                 logging.warning("Model %s attempt %d returned invalid JSON: %s", model, attempt, error)
-                time.sleep(attempt * 5)
+                time.sleep(5)
             except Exception as error:
                 last_error = error
-                if is_model_not_found(error):
-                    logging.warning("Model %s unavailable (%s). Trying next candidate.", model, error)
-                    break
-                if is_permanent_error(error):
-                    logging.error("Permanent Gemini API error on %s: %s", model, error)
+                if is_auth_error(error):
+                    logging.error("Authentication error on %s: %s", model, error)
                     raise
-                logging.warning("Model %s attempt %d failed: %s: %s", model, attempt, type(error).__name__, error)
-                time.sleep(attempt * 10)
+                if is_model_not_found(error):
+                    logging.warning("Model %s unavailable (%s). Trying next model.", model, error)
+                    break
+                if is_overloaded(error):
+                    logging.warning("Model %s overloaded/rate-limited (attempt %d): %s", model, attempt, error)
+                    if attempt == 1:
+                        time.sleep(10)
+                    else:
+                        logging.warning("Falling back to next Flash model after repeated 503/429 on %s.", model)
+                        break
+                else:
+                    logging.warning("Model %s attempt %d failed: %s: %s", model, attempt, type(error).__name__, error)
+                    time.sleep(10)
 
-    raise RuntimeError("All Gemini attempts failed. Last error: " + str(last_error))
-
-
-def group_items(client, models, items):
-    lines = []
-    for i, item in enumerate(items):
-        lines.append(f"{i}. [{item['source']}] {item['title']}")
-    user_prompt = NL.join(lines)
-
-    data, used_model = call_gemini_json(
-        client, models, GROUPING_RULES, user_prompt, temperature=0.0
-    )
-    if isinstance(data, list):
-        themes = data
-    elif isinstance(data, dict):
-        themes = data.get("themes")
-    else:
-        themes = None
-
-    if not isinstance(themes, list) or not themes:
-        raise ValueError("Grouping output missing non-empty 'themes' list: " + repr(data)[:300])
-
-    return themes, used_model
+    raise RuntimeError("All Gemini models failed. Last error: " + str(last_error))
 
 
-def write_section(client, active_model, theme, items):
-    lines = []
-    for n in theme.get("items", []):
-        if isinstance(n, int) and 0 <= n < len(items):
-            item = items[n]
-            lines.append(f"- [{item['source']}] {item['title']}")
-            summary = (item.get("summary") or "").strip()
-            if summary:
-                lines.append("  " + summary[:260])
-
-    if not lines:
-        return {"summary": "", "pattern": None}
-
-    user_prompt = "THEME: " + str(theme.get("name", "Untitled")) + NL + NL + "ITEMS:" + NL + NL.join(lines)
-    data, _ = call_gemini_json(
-        client, [active_model], WRITER_RULES, user_prompt, temperature=0.35
-    )
-
-    summary = str(data.get("summary") or "").strip()
-    pattern = data.get("pattern")
-    if isinstance(pattern, str):
-        pattern = pattern.strip() or None
-    else:
-        pattern = None
-
-    if str(theme.get("name", "")).strip().lower() == "also today":
-        pattern = None
-
-    return {"summary": summary, "pattern": pattern}
+def normalize_themes(themes):
+    cleaned = []
+    for theme in themes:
+        name = str(theme.get("name", "Untitled")).strip() or "Untitled"
+        pattern = theme.get("pattern")
+        if isinstance(pattern, str):
+            pattern = pattern.strip() or None
+        else:
+            pattern = None
+        if name.lower() == "also today":
+            pattern = None
+        cleaned.append({
+            "name": name,
+            "why_it_matters": str(theme.get("why_it_matters") or "").strip(),
+            "items": theme.get("items", []),
+            "summary": str(theme.get("summary") or "").strip(),
+            "pattern": pattern,
+        })
+    return cleaned
 
 
 def main():
@@ -226,22 +224,20 @@ def main():
         print("ERROR: items.json contains zero items. Refusing to call Gemini.")
         sys.exit(2)
 
-    client = genai.Client(api_key=api_key)
+    client = genai.Client(
+        api_key=api_key,
+        http_options=types.HttpOptions(timeout=REQUEST_TIMEOUT_MS),
+    )
     models = model_candidates()
 
-    logging.info("Grouping %d items (candidates: %s)...", len(items), ", ".join(models))
-    themes, active_model = group_items(client, models, items)
-    logging.info("Grouped into %d themes using model %s.", len(themes), active_model)
+    themes, active_model = generate_brief(client, models, items)
+    themes = normalize_themes(themes)
 
-    for idx, theme in enumerate(themes, start=1):
-        name = str(theme.get("name", "Untitled"))
-        written = write_section(client, active_model, theme, items)
-        theme["summary"] = written["summary"]
-        theme["pattern"] = written["pattern"]
-        flag = "with precedent" if written["pattern"] else "no precedent"
-        logging.info("  [%d/%d] %s (%s)", idx, len(themes), name[:50], flag)
-        if idx < len(themes):
-            time.sleep(2)
+    precedent_count = sum(1 for t in themes if t["pattern"])
+    logging.info("Generated %d themes (%d with precedent) via %s.", len(themes), precedent_count, active_model)
+    for idx, t in enumerate(themes, start=1):
+        flag = "with precedent" if t["pattern"] else "no precedent"
+        logging.info("  [%d/%d] %s (%d items, %s)", idx, len(themes), t["name"][:55], len(t["items"]), flag)
 
     result = {
         "model": active_model,
