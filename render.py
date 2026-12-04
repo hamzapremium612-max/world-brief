@@ -12,6 +12,7 @@ ask a model not to lose a story. Only a loop can prove it did not.
 Usage:  python render.py items.json themes.json brief.html
 """
 import json
+import os
 import sys
 from datetime import datetime, timezone
 
@@ -117,7 +118,7 @@ def validate(themes, item_count):
     return clean, warnings
 
 
-def render(data, themes, warnings, issue_no):
+def render(data, themes, warnings, issue_no, model_name=None):
     built = datetime.fromisoformat(data["built_at"])
     items = data["items"]
     out = []
@@ -146,7 +147,9 @@ def render(data, themes, warnings, issue_no):
 
     for theme in themes:
         add('<div class="theme">')
-        add('<div class="kicker">' + str(len(theme["items"])) + " stories</div>")
+        count = len(theme["items"])
+        unit = "story" if count == 1 else "stories"
+        add('<div class="kicker">' + str(count) + " " + unit + "</div>")
         add("<h2>" + esc(theme["name"]) + "</h2>")
         if theme.get("why_it_matters"):
             add('<p class="why">' + esc(theme["why_it_matters"]) + "</p>")
@@ -173,8 +176,9 @@ def render(data, themes, warnings, issue_no):
         add("</div>")
 
     add("<footer>")
+    model_tag = (" &middot; " + esc(model_name)) if model_name else ""
     add("Built " + built.strftime("%Y-%m-%d %H:%M UTC") + " &middot; " + str(len(items))
-        + " items from " + str(len(data["feeds"])) + " feeds<br>")
+        + " items from " + str(len(data["feeds"])) + " feeds" + model_tag + "<br>")
     add("Sources: " + " &middot; ".join(data["feeds"]) + "<br>")
     add("Green = reported and linked. Clay = interpretation, no source.")
     add("</footer></div></body></html>")
@@ -201,13 +205,31 @@ if __name__ == "__main__":
     print("items.json is " + str(round(age_hours, 1)) + "h old - fresh enough")
     with open(themes_path, encoding="utf-8") as f:
         raw_themes = json.load(f)
+    model_name = None
     if isinstance(raw_themes, dict):
+        model_name = raw_themes.get("model")
         raw_themes = raw_themes.get("themes", [])
 
     themes, validation_warnings = validate(raw_themes, len(data["items"]))
     warnings = data.get("warnings", []) + validation_warnings
 
-    html = render(data, themes, warnings, issue_no=1)
+    if len(sys.argv) >= 5:
+        issue_no = int(sys.argv[4])
+    else:
+        briefs_dir = os.path.dirname(os.path.abspath(out_path))
+        if os.path.isdir(briefs_dir):
+            existing = [
+                f for f in os.listdir(briefs_dir)
+                if f.endswith("-brief.html") and os.path.abspath(os.path.join(briefs_dir, f)) != os.path.abspath(out_path)
+            ]
+            issue_no = len(existing) + 1
+        else:
+            issue_no = 1
+
+    html = render(data, themes, warnings, issue_no=issue_no, model_name=model_name)
+    out_dir = os.path.dirname(out_path)
+    if out_dir:
+        os.makedirs(out_dir, exist_ok=True)
     with open(out_path, "w", encoding="utf-8") as f:
         f.write(html)
 

@@ -1,99 +1,117 @@
-name: Fetch the morning's items
+name: Build and email The Morning Brief
 
-# HOW THIS JOB IS TRIGGERED - and why the clock is no longer the main door.
+# Runs end-to-end on GitHub Actions using Gemini API + Brevo SMTP.
 #
-# All times below are Karachi (PKT, UTC+5). The cron values themselves are UTC
-# because GitHub requires it.
+# Schedule (all times UTC; PKT = UTC+5):
+#   17 2 * * *  -> 7:17am PKT (primary, off-the-hour to reduce GitHub cron lag)
+#   23 3 * * *  -> 8:23am PKT (backup if the first cron is dropped)
 #
-# THE PRIMARY DOOR IS THE PUSH, NOT THE SCHEDULE.
-# GitHub's SCHEDULER is what is broken, not Actions. Their own docs say a
-# scheduled run "can be delayed during periods of high load" and that "some
-# queued jobs may be dropped". Measured on this repo: 1.5h late on 26 Aug, 11h
-# on 28 Aug, 3.5h on 30 Aug 2026 - while a manual dispatch ran in 16 seconds,
-# minutes apart from one of those.
-#
-# The delay is a MOVING VARIABLE, so no cron can be tuned against it. Four
-# missed briefs proved that. The Claude routine has fired at 8:00am every
-# single day without exception, so it now pushes .fetch-trigger and WAITS for
-# items.json to change. How late GitHub's scheduler runs stopped mattering.
-#
-# WHY THE TWO MORNING CRONS STAY.
-# They cover the one failure the push cannot: the routine itself not running.
-# On a good day they land before 8:00am and the routine's own fetch is a fast
-# no-op. Two Actions minutes to remove a single point of failure.
-#
-# WHY TWO EVENING CRONS WERE REMOVED - 5 Sep 2026.
-# 7:00pm and 8:30pm THE EVENING BEFORE were a workaround shaped around the SIZE
-# of someone else's delay. They only landed in front of the 8:00am read if
-# GitHub happened to be 9.5 to 11.5 hours late. The delay moved to 3-5 hours
-# and they fell straight through the gap - which is what killed the whole
-# schedule-tuning approach. With the push door proven over four clean mornings
-# they were two runs a day firing into the void.
-#
-# Both remaining times are deliberately off the hour - GitHub's docs name the
-# top of the hour as peak load, which is when queued jobs get dropped.
+# An idempotency check at the start skips cleanly if today's brief was already
+# delivered and committed to briefs/YYYY-MM-DD-brief.html (unless manual
+# workflow_dispatch sets force=true).
 on:
   schedule:
-    - cron: "10 0 * * *"      #  5:10am PKT   - backstop only, if the routine does not fire
-    - cron: "20 1 * * *"      #  6:20am PKT   - backstop only, if the routine does not fire
-  workflow_dispatch:        # so it can be run by hand from the Actions tab
-
-  # THE POINT OF THIS DOOR.
-  # GitHub's SCHEDULER is what is broken, not Actions. A manual Run workflow
-  # executes instantly while cron runs hours late, and the delay is not even
-  # stable - 1.5h on 26 Aug, 11h on 28 Aug, 3.5h on 30 Aug. No schedule can be
-  # tuned against a number that moves eight hours in three days.
-  #
-  # So the Claude routine, which has fired at 8:00am every single day without
-  # exception, pushes .fetch-trigger and then WAITS for items.json to change.
-  # It stops guessing that a fetch already happened and watches for it instead.
-  #
-  # THE PATH FILTER IS NOT OPTIONAL. Without it, EVERY push fires this job -
-  # including this job's own commit of items.json, and the routine's nightly
-  # archive of the brief. That is an endless loop burning Actions minutes.
-  push:
-    paths:
-      - '.fetch-trigger'
+    - cron: "17 2 * * *"
+    - cron: "23 3 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Force rebuild and resend even if today's brief already exists"
+        type: boolean
+        default: false
 
 permissions:
-  contents: write           # it commits items.json back to the repo
+  contents: write
+
+concurrency:
+  group: morning-brief
+  cancel-in-progress: false
 
 jobs:
-  fetch:
+  brief:
     runs-on: ubuntu-latest
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.8-flash' }}
+      SMTP_HOST: ${{ vars.SMTP_HOST || 'smtp-relay.brevo.com' }}
+      SMTP_PORT: ${{ vars.SMTP_PORT || '587' }}
+      SMTP_USER: ${{ secrets.SMTP_USER }}
+      SMTP_PASS: ${{ secrets.SMTP_PASS }}
+      SENDER_EMAIL: ${{ secrets.SENDER_EMAIL }}
+      SENDER_NAME: "Hamza's AI Assistant"
+      RECIPIENT_EMAIL: ${{ secrets.RECIPIENT_EMAIL }}
     steps:
       - uses: actions/checkout@v4
 
+      - name: Check if today's brief was already delivered
+        id: check
+        run: |
+          TODAY=$(date -u +%Y-%m-%d)
+          DATE_LABEL=$(date -u +"%d %b %Y")
+          BRIEF_PATH="briefs/${TODAY}-brief.html"
+          echo "today=${TODAY}" >> "$GITHUB_OUTPUT"
+          echo "date_label=${DATE_LABEL}" >> "$GITHUB_OUTPUT"
+          echo "brief_path=${BRIEF_PATH}" >> "$GITHUB_OUTPUT"
+          if [ -f "$BRIEF_PATH" ] && [ "${{ inputs.force }}" != "true" ]; then
+            echo "Today's brief (${BRIEF_PATH}) was already delivered. Skipping."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/setup-python@v5
+        if: steps.check.outputs.skip != 'true'
         with:
           python-version: "3.12"
 
       - name: Install dependencies
+        if: steps.check.outputs.skip != 'true'
         run: pip install -r requirements.txt
 
-      # This machine CAN reach the open internet. That is the entire reason
-      # this job exists - Anthropic's sandbox cannot, so the fetching happens
-      # here and the thinking happens there.
-      - name: Fetch feeds
-        run: python fetch.py
-
-      - name: Fail if nothing came back
+      - name: Fetch RSS feeds (code, no AI)
+        if: steps.check.outputs.skip != 'true'
         run: |
+          python fetch.py
           COUNT=$(python -c "import json; print(len(json.load(open('items.json'))['items']))")
           echo "fetched $COUNT items"
           if [ "$COUNT" -eq 0 ]; then
-            echo "::error::All feeds returned zero items. Not committing - a stale items.json is better than an empty one."
+            echo "::error::All feeds returned zero items. Refusing to generate or send."
             exit 1
           fi
 
-      - name: Commit items.json
+      - name: Group headlines and write summaries (Gemini)
+        if: steps.check.outputs.skip != 'true'
+        run: python generate.py items.json themes.json
+
+      - name: Validate and render HTML (code, no AI)
+        if: steps.check.outputs.skip != 'true'
+        run: python render.py items.json themes.json "${{ steps.check.outputs.brief_path }}"
+
+      - name: Email brief via Brevo SMTP
+        if: steps.check.outputs.skip != 'true'
+        run: |
+          python send_email.py "${{ steps.check.outputs.brief_path }}" "The Morning Brief - ${{ steps.check.outputs.date_label }}"
+
+      # Commit ONLY after the email actually sends, so the archived file remains
+      # proof of delivery for watchdog.py.
+      - name: Commit items.json and delivered brief
+        if: steps.check.outputs.skip != 'true'
         run: |
           git config user.name "morning-brief-bot"
           git config user.email "noreply@github.com"
-          git add -f items.json
+          git add -f items.json "${{ steps.check.outputs.brief_path }}"
           if git diff --staged --quiet; then
             echo "nothing changed"
           else
-            git commit -m "items: $(date -u +%Y-%m-%d\ %H:%M) UTC"
+            git commit -m "brief: ${{ steps.check.outputs.today }} (Gemini)"
+            git pull --rebase origin main
             git push
           fi
+
+      - name: Send failure notice email if anything broke
+        if: failure() && steps.check.outputs.skip != 'true'
+        continue-on-error: true
+        run: |
+          python3 send_email.py --failure \
+            "No Morning Brief today - ${{ steps.check.outputs.date_label }}" \
+            "The GitHub Actions workflow failed before delivery. Inspect the run log at https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}"
