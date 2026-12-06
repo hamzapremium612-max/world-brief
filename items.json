@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-05T15:49:31.685535+00:00",
+ "built_at": "2026-12-06T12:14:31.379562+00:00",
  "feeds": [
   "BBC World",
   "Guardian World",
@@ -8,259 +8,341 @@
  ],
  "items": [
   {
+   "source": "Dawn",
+   "title": "Not even 1pc doubt that India is behind Reko Diq attack: Naqvi",
+   "summary": "<p>Interior Minister Mohsin Naqvi said on Sunday that India was behind the attack on the Reko Diq mining project camp in Balochistan’s Chagai district.</p>\n<p>“There is not [even] one per cent doubt that India is behind the attack,” he said while addressing a press conference alongside Balochistan Chief Minister Sarfraz Bugti.</p>\n<p>Naqvi said a total of seven terrorists were killed in the <a hre",
+   "link": "https://www.dawn.com/news/2049428/not-even-1pc-doubt-that-india-is-behind-reko-diq-attack-naqvi",
+   "hours_old": 0.3
+  },
+  {
+   "source": "Dawn",
+   "title": "Karachi commuters face traffic diversions, road closures for Sindh Culture Day rallies",
+   "summary": "<p>Several roads across Karachi, particularly in the city’s Red Zone, were closed to traffic on Sunday due to rallies for Sindhi Culture Day, with alternative routes suggested for commuters.</p>\n<p>Karachi Traffic Police (KTP), in a <a class=\"link--external\" href=\"https://www.facebook.com/story.php?story_fbid=1497346745863940&amp;id=100067658855975&amp;rdid=0Gd6REGpApmqrV3p\" rel=\"nofollow noopener",
+   "link": "https://www.dawn.com/news/2049412/karachi-commuters-face-traffic-diversions-road-closures-for-sindh-culture-day-rallies",
+   "hours_old": 0.7
+  },
+  {
+   "source": "Dawn",
+   "title": "Pakistan conveys 'deepest condolences' over deaths of 3 foreigners in Reko Diq camp attack",
+   "summary": "<p>Foreign Secretary Ambassador Asim Iftikhar Ahmad has conveyed Pakistan’s “deepest condolences” to Australian and South African diplomats on the deaths of their nationals in a terrorist attack on the Reko Diq mining project camp in Balochistan’s Chagai district.</p>\n<p>Eight people, including three foreigners, were killed on Saturday after terrorists <a href=\"https://www.dawn.com/news/2049174\">a",
+   "link": "https://www.dawn.com/news/2049413/pakistan-conveys-deepest-condolences-over-deaths-of-3-foreigners-in-reko-diq-camp-attack",
+   "hours_old": 1.0
+  },
+  {
+   "source": "Guardian World",
+   "title": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
+   "summary": "<p>Anthony Albanese tells crowd ‘you do not stand alone’ as thousands come to remember lives lost at Hanukah celebration on 14 December</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily n",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
+   "hours_old": 1.2
+  },
+  {
    "source": "BBC World",
-   "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-   "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+   "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+   "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+   "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+   "hours_old": 1.4
+  },
+  {
+   "source": "Guardian World",
+   "title": "Israeli ultra-Orthodox leaders discuss joining Eisenkot coalition as deadline looms",
+   "summary": "<p>Chief rival to Netanyahu has vowed to form emergency minority government if negotiations prove unsuccessful</p><p>Israeli ultra-Orthodox leaders have met to consider a proposed coalition with the prime ministerial hopeful Gadi Eisenkot as the chief rival to Benjamin Netanyahu races to shore up political alliances before a Sunday deadline to form a coalition government.</p><p>Eisenkot, whose Yas",
+   "link": "https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline",
+   "hours_old": 1.4
+  },
+  {
+   "source": "Dawn",
+   "title": "Shanghai heat shatters December record as snowstorm hits Beijing",
+   "summary": "<p>Shanghai broke its December temperature record for a second consecutive day on Sunday, with mercury in the eastern Chinese metropolis climbing to 26.6°C, even as a snowstorm arrived in Beijing.</p>\n<p>The unusual warm spell followed a record-breaking Saturday, when the Xujiahui meteorological station in central Shanghai logged 25.2°C, surpassing the previous record for the month of 24.1°C set i",
+   "link": "https://www.dawn.com/news/2049426/shanghai-heat-shatters-december-record-as-snowstorm-hits-beijing",
+   "hours_old": 1.9
+  },
+  {
+   "source": "Guardian World",
+   "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
+   "summary": "<p>Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
+   "hours_old": 2.5
+  },
+  {
+   "source": "Dawn",
+   "title": "India's SpiceJet auditors flag 'significant doubt' over airline's survival",
+   "summary": "<p>Auditors of India’s SpiceJet said they ‌were unable to give an opinion on its financial statements or determine whether it was appropriate for the cash-strapped airline to prepare its accounts on the assumption that it could continue operating.</p>\n<p>Sunday’s ​disclaimer, accompanying news of a consolidated net loss of 18.10 billion Indian rupees ($195 ​million) for the year ended March 2026, ",
+   "link": "https://www.dawn.com/news/2049422/indias-spicejet-auditors-flag-significant-doubt-over-airlines-survival",
+   "hours_old": 2.5
+  },
+  {
+   "source": "BBC World",
+   "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+   "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+   "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+   "hours_old": 3.1
+  },
+  {
+   "source": "Guardian World",
+   "title": "Madrid’s Palacio del Capricho opens to public for first time after rescue from ruin",
+   "summary": "<p>Long-forgotten 18th-century palace was built for Duchess of Osuna, patron of Goya and ‘the biggest feminist of them all’</p><p>A long-forgotten 18th-century palace in Madrid whose walls once heaved with works by <a href=\"https://www.theguardian.com/world/2021/apr/04/spanish-town-summons-goya-home-stem-decline\">Francisco de Goya</a>, and whose elegant salons fizzed with the ideas, debates and pa",
+   "link": "https://www.theguardian.com/world/2026/dec/06/palacio-del-capricho-madrid-opens-restoration-duchess-of-osuna",
+   "hours_old": 3.2
+  },
+  {
+   "source": "BBC World",
+   "title": "'Cutting contact with my family was devastating, but I found peace'",
+   "summary": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
+   "link": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
+   "hours_old": 3.3
+  },
+  {
+   "source": "Dawn",
+   "title": "German FM terms close collaboration between E4 and R4 countries, including Pakistan, of ‘highest importance’",
+   "summary": "<p>Germany’s Foreign Minister Johann Wadephul on Sunday said that close collaboration between E4 and R4 countries was of the “highest importance” for responding to ongoing conflicts.</p>\n<p>The German minister, who <a href=\"https://www.dawn.com/news/2049341\">arrived</a> in Pakistan last night on a <a href=\"https://www.dawn.com/news/2049004\">brief visit</a>, was welcomed at the foreign ministry by ",
+   "link": "https://www.dawn.com/news/2049420/german-fm-terms-close-collaboration-between-e4-and-r4-countries-including-pakistan-of-highest-importance",
+   "hours_old": 3.8
+  },
+  {
+   "source": "Guardian World",
+   "title": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
+   "summary": "<p>Move just before Christmas means losing festive sales but small businesses are angry their content could be used to train AI models</p><p>Artists and makers are closing their shops on Etsy even though it means missing out on vital Christmas sales after the online marketplace said their content could be used to train <a href=\"https://www.theguardian.com/technology/artificialintelligenceai\">AI</a",
+   "link": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
+   "hours_old": 4.2
+  },
+  {
+   "source": "Dawn",
+   "title": "India, UK working to resolve Scotch whisky row: British envoy",
+   "summary": "<p>Britain’s top diplomat in India on Sunday expressed confidence that both countries will soon resolve a row over Scotch whisky imports, saying a “good solution” would be found.</p>\n<p>The disagreement centres on whether bulk Scotch whisky shipped to India for blending should qualify for lower tariffs granted under the countries’ landmark free trade pact, which <a href=\"https://www.dawn.com/news/",
+   "link": "https://www.dawn.com/news/2049418/india-uk-working-to-resolve-scotch-whisky-row-british-envoy",
+   "hours_old": 4.6
+  },
+  {
+   "source": "Guardian World",
+   "title": "Surfer in his 20s killed in suspected shark attack on NSW south coast",
+   "summary": "<p>Police say search called off after man reported to have been attacked by shark at Handkerchief beach, south of Narooma, on Sunday</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
+   "hours_old": 4.8
+  },
+  {
+   "source": "Guardian World",
+   "title": "Heatwaves intensify in Queensland and WA as bushfire risk spikes in Australia’s south-east",
+   "summary": "<p>South Australia endured temperatures as high as 46C on Sunday ahead of an expected cool change</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Austra",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/06/heatwaves-intensify-in-queensland-and-wa-as-bushfire-risk-spikes-in-australias-south-east",
+   "hours_old": 5.7
+  },
+  {
+   "source": "Dawn",
+   "title": "Israel's Eisenkot faces deadline in bid to end Netanyahu era",
+   "summary": "<p>Israel’s ex-military chief Gadi Eisenkot, who is vying ​to unseat Prime Minister Benjamin Netanyahu, faces a Sunday night deadline to announce he has ‌managed to form a new government or request another two weeks to try to do so.</p>\n<p>Eisenkot, who said on Friday that he was working to form as broad a <a href=\"https://www.dawn.com/news/2048454\">coalition</a> as possible, was tapped to form a ",
+   "link": "https://www.dawn.com/news/2049416/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era",
+   "hours_old": 5.9
+  },
+  {
+   "source": "Dawn",
+   "title": "Iranian diesel smuggling continues amid sales slump",
+   "summary": "<p>KARACHI: Amid a downward trend in local diesel sales, industry sources claim that smuggling from Iran continues without hindrance.</p>\n<p>They said that declining sales of local diesel suggest the arrival of low-priced smuggled product from Iran.</p>\n<p>Diesel sales fell 9 per cent year-on-year (YoY) and 11pc month-on-month (MoM) to 620,000 tonnes in November 2026. Sales during July-November FY",
+   "link": "https://www.dawn.com/news/2049323/iranian-diesel-smuggling-continues-amid-sales-slump",
+   "hours_old": 6.0
+  },
+  {
+   "source": "Guardian World",
+   "title": "More than 1.5m Meta accounts removed in first year of Australia’s under-16s social media ban, company says",
+   "summary": "<p>Tech company is using AI to identify more underage accounts but Australian communications minister says there are ‘still too many kids on social media’</p><p>More than 1.5m Facebook and Instagram accounts used by under-16s have been removed over the past year, Meta says, as investigations into the social media sites by the online safety watchdog continue for potential non-compliance.</p><p>The ",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says",
+   "hours_old": 6.2
+  },
+  {
+   "source": "Tribune",
+   "title": "RAW directly involved in planning Reko Diq attack, says Naqvi",
+   "summary": "Interior minister says govt has obtained important evidence, which pointed to foreign assistance",
+   "link": "https://tribune.com.pk/story/2644202/raw-directly-involved-in-planning-reko-diq-attack-says-naqvi",
+   "hours_old": 6.4
+  },
+  {
+   "source": "Guardian World",
+   "title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
+   "summary": "<p>⁠John Ratcliffe says Russian president plans to break Kyiv this winter but that Kremlin’s assessment of the war was ‘rosier’ than that of US intelligence</p><p>Vladimir Putin is unlikely to consider a diplomatic end to the Ukraine war until at ⁠least next spring, the director of the CIA has said.</p><p>The Kremlin was poised to fight through the winter while Ukraine ⁠holds its ground, ⁠John Rat",
+   "link": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief",
+   "hours_old": 7.0
+  },
+  {
+   "source": "Tribune",
+   "title": "Malcolm McDowell on the lost art of curiosity",
+   "summary": "Actor discusses new film 'Last Train to Fortune', how moviegoing experience has changed",
+   "link": "https://tribune.com.pk/story/2644198/malcolm-mcdowell-on-the-lost-art-of-curiosity",
+   "hours_old": 7.7
+  },
+  {
+   "source": "Dawn",
+   "title": "K-IV pipeline-laying work on Karachi's University Road remains incomplete even after a year",
+   "summary": "<p>• Lines between Nipa Chowrangi and Hassan Square were to be laid in two months when excavation began in Nov 2025<br />• Situation on ground suggests project’s latest deadline of Dec 31 is set to be missed<br />• KWSSIP official cites relocation of utility lines as main reason for delays in work</p>\n<p>KARACHI: Even after more than a year, work on laying giant pipes as part of the K-IV augmentat",
+   "link": "https://www.dawn.com/news/2049306/k-iv-pipeline-laying-work-on-karachis-university-road-remains-incomplete-even-after-a-year",
+   "hours_old": 8.4
+  },
+  {
+   "source": "Tribune",
+   "title": "Protecting those who protect our children",
+   "summary": "Balochistan’s female polio workers deserve their dignity, safety and rights to be protected",
+   "link": "https://tribune.com.pk/story/2644192/protecting-those-who-protect-our-children",
+   "hours_old": 8.8
+  },
+  {
+   "source": "BBC World",
+   "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+   "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-   "hours_old": 0.2
+   "hours_old": 8.9
   },
   {
-   "source": "Guardian World",
-   "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
-   "summary": "<p>‘Vile, brutal and completely cynical’ attack injures five, including two children, as they pose for photo</p><p>Russian drones have targeted people taking photographs of the Christmas tree in the Ukrainian city of Zaporizhzhia’s main square, injuring five including two young children.</p><p>Video footage of the attack showed a group posing for pictures with Ukrainian flags in front of the 20-me",
-   "link": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
-   "hours_old": 0.2
+   "source": "Dawn",
+   "title": "Fresh snowfall brings misery for GB residents",
+   "summary": "<p>• Mercury plunges below -20°C, severing vital mountain road links<br />• Several areas face six-month isolation under a foot of snow</p>\n<p>GILGIT: Residents across the high-altitude valleys of Gilgit-Baltistan faced worsening <a href=\"https://www.dawn.com/news/2046205\">winter hardships</a> on Saturday as fresh snowfall and plunging temperatures stranded remote communities and severed vital roa",
+   "link": "https://www.dawn.com/news/2049340/fresh-snowfall-brings-misery-for-gb-residents",
+   "hours_old": 8.9
+  },
+  {
+   "source": "Tribune",
+   "title": "UN Climate summits don’t have to keep failing",
+   "summary": "As veteran insiders, we know how to fix them",
+   "link": "https://tribune.com.pk/story/2644191/un-climate-summits-dont-have-to-keep-failing",
+   "hours_old": 8.9
   },
   {
    "source": "BBC World",
-   "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-   "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
-   "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-   "hours_old": 0.6
+   "title": "Surfer dies in shark attack in eastern Australia",
+   "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+   "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+   "hours_old": 9.2
   },
   {
-   "source": "Guardian World",
-   "title": "Germany returns ‘lost’ stone age artefacts stolen from Greece by Nazi official",
-   "summary": "<p>More than 8,000 objects, thought to be missing for decades, were excavated from cave near Thebes during occupation</p><p>The German state of Saxony-Anhalt has returned more than 8,000 stone age artefacts excavated by a Nazi archaeologist from a cave in Greece near Thebes in 1941, Greek authorities have said.</p><p>For decades the artefacts, which consist of 8,086 stone and three bone objects, 2",
-   "link": "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece",
-   "hours_old": 1.7
+   "source": "Tribune",
+   "title": "Cross-border drama",
+   "summary": "The controversy over Netflix's first Pakistani original series shows how fragile that cultural connection remains",
+   "link": "https://tribune.com.pk/story/2644185/cross-border-drama",
+   "hours_old": 9.2
   },
   {
-   "source": "Guardian World",
-   "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
-   "summary": "<p>Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agency</p><ul><li><p><a href=\"https://www.theguardian.com/technology/2026/dec/05/why-mi6-chief-issued-warnings-russian-ai-cyber-attacks\">Why has MI6 chief issued warnings about Russian AI cyber-attacks?</a></p></li></ul><p>The head of Britain’s foreign intelligence age",
-   "link": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
-   "hours_old": 2.0
+   "source": "Dawn",
+   "title": "2050 master plan of Lahore division gets LDA’s nod",
+   "summary": "<p>LAHORE: The governing body of the Lahore Development Authority (LDA) on Saturday approved the long-awaited <a href=\"https://www.dawn.com/news/1997260\">Lahore Division Master Plan-2050</a>, billed as the country’s first digital interactive master plan. The plan aims to regulate urban growth, protect agricultural land and address environmental challenges.</p>\n<p>The approval was granted during th",
+   "link": "https://www.dawn.com/news/2049359/2050-master-plan-of-lahore-division-gets-ldas-nod",
+   "hours_old": 9.5
   },
   {
-   "source": "Guardian World",
-   "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
-   "summary": "<p>Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports</p><p>Twenty-six people have died after being trapped in a burning tunnel on an expressway in China after a truck caught fire, state media has reported.</p><p>“A heavy duty semi-trailer truck caught fire, trapping vehicles and people” in the Jikeng tunnel on the Shenyang-Haikou expr",
-   "link": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
-   "hours_old": 2.8
+   "source": "Tribune",
+   "title": "The teacher is not the therapist",
+   "summary": "Schools expect teachers to manage children's mental health without the training, time or support the job demands",
+   "link": "https://tribune.com.pk/story/2644172/the-teacher-is-not-the-therapist",
+   "hours_old": 10.5
+  },
+  {
+   "source": "Tribune",
+   "title": "FM Dar calls for ‘consistent, non-discriminatory’ approach to terrorism after Reko Diq attack",
+   "summary": "German FM stresses importance of close cooperation between E4 and R4 to strengthen efforts to resolve conflicts",
+   "link": "https://tribune.com.pk/story/2644164/fm-dar-german-counterpart-discuss-bilateral-ties-cooperation",
+   "hours_old": 10.9
+  },
+  {
+   "source": "Tribune",
+   "title": "The lost art of ease",
+   "summary": "With cameras and calendars playing such profound roles for us, ordinary social life has become strangely exhausting",
+   "link": "https://tribune.com.pk/story/2644162/the-lost-art-of-ease",
+   "hours_old": 11.2
+  },
+  {
+   "source": "Tribune",
+   "title": "Seeing beyond disability",
+   "summary": "A Pakistani diplomat is turning her struggle for inclusion into a global call for equal opportunity and assistive tech",
+   "link": "https://tribune.com.pk/story/2644161/seeing-beyond-disability",
+   "hours_old": 11.4
+  },
+  {
+   "source": "Tribune",
+   "title": "Tanker catches fire after hitting sea mine in Hormuz, Iran says",
+   "summary": "US military probes friendly fire in jet downed near Iran, media reports say",
+   "link": "https://tribune.com.pk/story/2644159/us-military-probes-friendly-fire-in-jet-downed-near-iran-media-reports-say",
+   "hours_old": 11.6
+  },
+  {
+   "source": "Tribune",
+   "title": "Saudi-led coalition says Houthi drone intercepted over Riyadh",
+   "summary": "Yemeni army says it carried out 553 operations against Houthis on seven fronts",
+   "link": "https://tribune.com.pk/story/2644158/saudi-led-coalition-intercepts-houthi-drone-targeting-riyadh-region",
+   "hours_old": 11.9
+  },
+  {
+   "source": "Tribune",
+   "title": "Pakistan’s ride to Tiangong",
+   "summary": "China gave us a seat in orbit, but turning that experience into a lasting capability is what we have to focus on now",
+   "link": "https://tribune.com.pk/story/2644157/pakistans-ride-to-tiangong",
+   "hours_old": 11.9
+  },
+  {
+   "source": "BBC World",
+   "title": "US military executes Fort Hood attacker by firing squad",
+   "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+   "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+   "hours_old": 14.4
+  },
+  {
+   "source": "BBC World",
+   "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+   "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+   "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+   "hours_old": 15.5
+  },
+  {
+   "source": "BBC World",
+   "title": "Greece tax site temporarily taken offline over cyber-attack",
+   "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+   "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+   "hours_old": 16.0
   },
   {
    "source": "BBC World",
    "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
    "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-   "hours_old": 3.3
+   "hours_old": 17.2
   },
   {
    "source": "BBC World",
-   "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-   "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-   "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-   "hours_old": 4.8
+   "title": "Hezbollah says it is launching political campaign to defend its existence",
+   "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+   "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+   "hours_old": 17.3
+  },
+  {
+   "source": "BBC World",
+   "title": "Trump renames California forest after film star John Wayne",
+   "summary": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
+   "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+   "hours_old": 19.2
   },
   {
    "source": "Guardian World",
-   "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
-   "summary": "<p>Chinese exporters see UK as attractive because it is one of wealthiest car markets and has not imposed steep tariffs</p><p>New Chinese entrants to the British car market could prompt manufacturers to drop prices, as they export their home country’s brutal electric vehicle price war, according to the UK boss of one brand.</p><p>Michael Yang, the UK managing director of Geely Auto, said he believ",
-   "link": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
-   "hours_old": 4.8
+   "title": "Girl, 11, dies after incident on small boat trying to cross Channel",
+   "summary": "<p>Police investigation has begun, officials say, into death of child who was Turkish national</p><p>A girl has died after an incident on a small boat crossing the Channel.</p><p>Kent police confirmed on Saturday the child was 11 years old and a Turkish national.</p> <a href=\"https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel\">Continue reading...</a>",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
+   "hours_old": 19.4
   },
   {
    "source": "BBC World",
-   "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-   "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
-   "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-   "hours_old": 5.8
-  },
-  {
-   "source": "Guardian World",
-   "title": "City of broken glass: Kharkiv’s clear-up becomes daily toil amid Russian bombs",
-   "summary": "<p>City ‘is called the capital of resilience in Ukraine’, says its mayor, though about 160,000 residents have lost their homes</p><p>In the east of Kharkiv, 20 miles from the Russian border, the impact of the previous night’s bombing is all too evident. The first snow of the winter is falling, the mercury at zero. People line up to collect blankets and sheeting from the Red Cross; workers board up",
-   "link": "https://www.theguardian.com/world/2026/dec/05/ukraine-kharkiv-clears-up-russian-bombing-resilience",
-   "hours_old": 5.8
-  },
-  {
-   "source": "BBC World",
-   "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-   "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
-   "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-   "hours_old": 6.9
-  },
-  {
-   "source": "Guardian World",
-   "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
-   "summary": "<p>Steven Mylrea and his dog buzzed Havana in an ultralight seaplane on Friday, before returning to Florida airport</p><p>A Canadian man and his dog buzzed Havana in an ultralight seaplane on Friday, scattering pamphlets calling for the overthrow of Cuba’s communist government, and dropping strips of beef jerky.</p><p>The action angered the Cuban government, with President Miguel Diaz Canel callin",
-   "link": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
-   "hours_old": 9.3
-  },
-  {
-   "source": "BBC World",
-   "title": "Highway tunnel fire in China kills 26, state media reports",
-   "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
-   "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-   "hours_old": 9.7
-  },
-  {
-   "source": "Tribune",
-   "title": "Gold price jumps Rs14,500 per tola amid global market uncertainty",
-   "summary": "In international bullion market, the price of gold rises by $145 per ounce to $3,794",
-   "link": "https://tribune.com.pk/story/2644053/gold-price-jumps-rs14500-per-tola-amid-global-market-uncertainty",
-   "hours_old": 10.0
-  },
-  {
-   "source": "Guardian World",
-   "title": "Rivalries, rifts and an electoral rout: the chaotic demise of Podemos",
-   "summary": "<p>Pablo Iglesias and his anti-austerity party upended Spain’s bipartisan political system. Then everything fell apart</p><p>In January 2020, a ponytailed, leftwing former university lecturer with a nice line in rallying cries – “you don’t take heaven by consensus, you take it by force” – cemented his party’s extraordinary rise from protest camps to parliament by becoming one of Spain’s deputy pri",
-   "link": "https://www.theguardian.com/world/2026/dec/05/demise-podemos-spain-election",
-   "hours_old": 10.8
-  },
-  {
-   "source": "Guardian World",
-   "title": "At least two Australians among miners taken hostage in Pakistan",
-   "summary": "<p>Militants attack a camp at Barrick Mining’s Reko Diq copper-gold project and take a group of people hostage, including foreign nationals</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">dai",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
-   "hours_old": 11.1
-  },
-  {
-   "source": "Guardian World",
-   "title": "Anthony Albanese to visit Mar-a-Lago for first time as Donald Trump relocates G20 dinner",
-   "summary": "<p>US president says he invited as many as 15 world leaders from ‘very important countries’</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">daily political email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Anthony Al",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/05/anthony-albanese-visit-mar-a-lago-first-time-donald-trump-relocates-g20-dinner-ntwnfb",
-   "hours_old": 11.4
-  },
-  {
-   "source": "BBC World",
-   "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-   "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-   "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-   "hours_old": 12.0
-  },
-  {
-   "source": "BBC World",
-   "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-   "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
-   "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-   "hours_old": 12.1
-  },
-  {
-   "source": "Tribune",
-   "title": "Nvidia's Huang to appear before US House intelligence panel on December 10",
-   "summary": "Jensen Huang faces fresh scrutiny over Nvidia's China links and supply of advanced AI chips",
-   "link": "https://tribune.com.pk/story/2644045/nvidias-huang-to-appear-before-us-house-intelligence-panel-on-december-10",
-   "hours_old": 12.5
-  },
-  {
-   "source": "Guardian World",
-   "title": "Children’s smartwatches with calorie counters spark eating disorder fears",
-   "summary": "<p>Health experts say children should never be tracking calories and smart devices can lead to obsessive behaviour</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></",
-   "link": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
-   "hours_old": 13.3
-  },
-  {
-   "source": "Tribune",
-   "title": "Dar, Egyptian FM reaffirm commitment to bolster bilateral cooperation",
-   "summary": "Leaders meet on sidelines of 24th Doha Forum",
-   "link": "https://tribune.com.pk/story/2644036/fm-dar-arrives-in-qatar-to-attend-24th-doha-forum-fo",
-   "hours_old": 13.6
-  },
-  {
-   "source": "BBC World",
-   "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
-   "summary": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.",
-   "link": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
-   "hours_old": 14.1
-  },
-  {
-   "source": "Tribune",
-   "title": "Trump says US 'running Venezuela,' claims 65b barrels of oil belong to America",
-   "summary": "US president says Venezuela operation 'just the beginning of driving out enemies of peace, stability across region'",
-   "link": "https://tribune.com.pk/story/2644032/trump-says-us-running-venezuela-claims-65b-barrels-of-oil-belong-to-america",
-   "hours_old": 14.4
-  },
-  {
-   "source": "Tribune",
-   "title": "Vance meets UAE and Qatari officials as Iran diplomatic contacts continue: report",
-   "summary": "US F-16 jet 'struck by a missile fired by another US jet,' Iran's top military command claims",
-   "link": "https://tribune.com.pk/story/2644030/irans-revolutionary-guard-says-oil-tanker-explodes-east-of-strait-of-hormuz",
-   "hours_old": 15.4
-  },
-  {
-   "source": "Tribune",
-   "title": "Saudi-led coalition says Houthis attacked Farasan port pier with ballistic missile",
-   "summary": "Warning alert activated in southwestern Saudi Arabia over 'potential danger'",
-   "link": "https://tribune.com.pk/story/2644029/loud-explosion-heard-in-riyadh-as-saudi-led-coalition-intercepts-houthi-missile",
-   "hours_old": 15.5
-  },
-  {
-   "source": "Tribune",
-   "title": "PM Shehbaz returns home after ECO summit in Iran, four-day Russia visit",
-   "summary": "Naqvi congratulates premier on successful visit to Iran, Russia",
-   "link": "https://tribune.com.pk/story/2644028/pm-shehbaz-returns-home-after-eco-summit-in-iran-four-day-russia-visit",
-   "hours_old": 15.7
-  },
-  {
-   "source": "Tribune",
-   "title": "At least five martyred, including security personnel, in terrorist attack on Reko Diq camp: CM Bugti",
-   "summary": "950 people secured, four terrorists killed as operation continues to free remaining hostages",
-   "link": "https://tribune.com.pk/story/2644027/terrorists-attack-reko-diq-camp-in-chagai-take-foreign-nationals-citizens-hostage-cm-bugti",
-   "hours_old": 16.3
-  },
-  {
-   "source": "BBC World",
-   "title": "Trump posthumously pardons jazz legend Billie Holiday",
-   "summary": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
-   "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
-   "hours_old": 17.9
-  },
-  {
-   "source": "Tribune",
-   "title": "Pakistan walks tightrope over Saudi deployment",
-   "summary": "Clarifies troop presence won't affect mediation role",
-   "link": "https://tribune.com.pk/story/2644024/pakistan-walks-tightrope-over-saudi-deployment",
-   "hours_old": 18.7
-  },
-  {
-   "source": "Tribune",
-   "title": "PM renews offer to host US-Iran talks",
-   "summary": "Voices concern over rising regional tensions\n  Calls for barrier-free trade among ECO states\n  Says IWT must be uphe",
-   "link": "https://tribune.com.pk/story/2644022/pm-renews-offer-to-host-us-iran-talks",
-   "hours_old": 18.7
-  },
-  {
-   "source": "Tribune",
-   "title": "Opposition explores grand alliance to unseat PM",
-   "summary": "Plans to seek PPP's support for no-trust move  against Shehbaz",
-   "link": "https://tribune.com.pk/story/2644026/opposition-explores-grand-alliance-to-unseat-pm",
-   "hours_old": 18.7
-  },
-  {
-   "source": "Tribune",
-   "title": "Bilawal seeks to break cycle of political strife",
-   "summary": "Says public has paid the price for politicians' battles",
-   "link": "https://tribune.com.pk/story/2644025/bilawal-seeks-to-break-cycle-of-political-strife",
-   "hours_old": 18.7
-  },
-  {
-   "source": "BBC World",
-   "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+   "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
    "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
    "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-   "hours_old": 18.9
+   "hours_old": 20.3
   },
   {
    "source": "Guardian World",
-   "title": "Thousands flock to Cuban beach in search of shipwreck’s washed-up goods",
-   "summary": "<p>Chocolate, beer, cigarettes and electrical goods were among items strewn along coast after cargo ship sank in storm</p><p>Thousands of people flocked this week to a stretch of beach west of Havana strewn with everything from chocolate gold coins to cans of beer, Marlboro cigarettes and rechargeable fans ⁠after a container ship sank 3 miles (4.8km) off Cuba’s north coast.</p><p>The Cuban governm",
-   "link": "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima",
-   "hours_old": 21.2
+   "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
+   "summary": "<p>‘Vile, brutal and completely cynical’ attack injures five, including two children, as they pose for photo</p><p>Russian drones have targeted people taking photographs of the Christmas tree in the Ukrainian city of Zaporizhzhia’s main square, injuring five including two young children.</p><p>Video footage of the attack showed a group posing for pictures with Ukrainian flags in front of the 20-me",
+   "link": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
+   "hours_old": 20.3
+  },
+  {
+   "source": "Guardian World",
+   "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+   "summary": "<p>Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports</p><p>Twenty-six people have died after being trapped in a burning tunnel on an expressway in China after a truck caught fire, state media has reported.</p><p>“A heavy duty semi-trailer truck caught fire, trapping vehicles and people” in the Jikeng tunnel on the Shenyang-Haikou expr",
+   "link": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+   "hours_old": 23.2
   }
  ],
- "warnings": [
-  "Dawn: returned ZERO entries - the feed may be dead"
- ]
+ "warnings": []
 }
