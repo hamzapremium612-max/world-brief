@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-09T17:02:20.418845+00:00",
+ "built_at": "2026-12-10T18:36:27.618234+00:00",
  "feeds": [
   "BBC World",
   "Guardian World",
@@ -8,341 +8,259 @@
  ],
  "items": [
   {
-   "source": "Dawn",
-   "title": "Govt reduces diesel price by Rs2 per litre as petrol rate remains unchanged",
-   "summary": "<p>The government on Wednesday reduced the price of diesel by Rs2 per litre, while the price of petrol stood at Rs315 per litre for the <a href=\"https://www.dawn.com/news/2049896\">third consecutive day</a>, according to a notification by the Oil and Gas Regulatory Authority (Ogra).</p>\n<p>Following the revision, diesel will retail at Rs335 per litre on Dec 10 (Thursday). Petrol will continue to co",
-   "link": "https://www.dawn.com/news/2050119/govt-reduces-diesel-price-by-rs2-per-litre-as-petrol-rate-remains-unchanged",
-   "hours_old": 0.0
-  },
-  {
-   "source": "Dawn",
-   "title": "Stick-y situation: FIA says 6 arrested for posing as hockey players headed to US for tournament",
-   "summary": "<p>KARACHI: The Federal Investigation Agency’s (FIA) Anti-Human Trafficking Circle (AHTC) on Wednesday claimed to have arrested six suspects attempting to leave the country and settle in the United States by pretending to be hockey players headed for a tournament.</p>\n<p>According to the AHTC’s deputy director, Muhammad Ajmal, the suspects claimed to be heading to the US to take part in a tourname",
-   "link": "https://www.dawn.com/news/2050124/stick-y-situation-fia-says-6-arrested-for-posing-as-hockey-players-headed-to-us-for-tournament",
-   "hours_old": 0.4
-  },
-  {
-   "source": "Dawn",
-   "title": "PM Shehbaz emphasises cooperation between Pakistan, US in countering terrorism",
-   "summary": "<p>Prime Minister Shehbaz Sharif on Wednesday emphasised the need for “close cooperation” between Pakistan and the United States in countering terrorism.</p>\n<p>According to the Prime Minister’s Office (PMO), the premier made the remarks in a meeting with US Under Secretary of State for Political Affairs Allison Hooker, who called on him in Islamabad.</p>\n<p>Hooker is in Islamabad for face-to-face",
-   "link": "https://www.dawn.com/news/2050110/pm-shehbaz-emphasises-cooperation-between-pakistan-us-in-countering-terrorism",
-   "hours_old": 0.6
-  },
-  {
-   "source": "BBC World",
-   "title": "Elephant grave offers rare glimpse into life of early humans",
-   "summary": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
-   "link": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
-   "hours_old": 0.8
-  },
-  {
    "source": "Guardian World",
-   "title": "Oldest known case of elephant butchery 2.6m years ago discovered in Ethiopia",
-   "summary": "<p>Carved-up remains found with tooth marks from wild carnivores, suggesting humans competed for the carcass</p><p>A 10-tonne elephant that died 2.6m years ago was carved up by early humans, researchers have discovered, in what they believe to be the oldest known case of elephant butchery.</p><p>The remains of the elephant, discovered at a site in <a href=\"https://www.theguardian.com/world/ethiopi",
-   "link": "https://www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar",
-   "hours_old": 1.0
-  },
-  {
-   "source": "Dawn",
-   "title": "SC takes note of lack of financial autonomy for Sindh police, observes force bound to ‘whims’ of govt",
-   "summary": "<p>ISLAMABAD: The Supreme Court on Wednesday took note of the Sindh police’s lack of financial autonomy, observing that the force remained bound to the “whims” of the government and no longer served as a shield for the citizens, but rather as a “sword” for the ruler.</p>\n<p>To that effect, the court tasked the Sindh chief secretary with the formation of a five-member committee to assess financial ",
-   "link": "https://www.dawn.com/news/2050117/sc-takes-note-of-lack-of-financial-autonomy-for-sindh-police-observes-force-bound-to-whims-of-govt",
-   "hours_old": 1.2
+   "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+   "summary": "<p>Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers</p><ul><li><p><a href=\"https://www.theguardian.com/world/2026/dec/10/tell-us-are-you-affected-by-uks-ban-on-entries-from-eritrea\">Tell us: are you affected by UK’s ban on entries from Eritrea?</a></p><p></p></li></ul><p>All Eritreans have been banned from visiting the UK in an unprecedented mov",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+   "hours_old": 0.9
   },
   {
    "source": "BBC World",
-   "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
-   "summary": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
-   "link": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
-   "hours_old": 1.3
+   "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+   "summary": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
+   "link": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+   "hours_old": 1.1
   },
   {
    "source": "BBC World",
-   "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-   "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
-   "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-   "hours_old": 1.4
-  },
-  {
-   "source": "Dawn",
-   "title": "PPP says PM phoned Bilawal, thanked him for appreciating govt's performance in Parliament address",
-   "summary": "<p>Prime Minister Shehbaz Sharif held a phone call with PPP Chairman Bilawal Bhutto-Zardari on Wednesday and thanked him for appreciating the government’s performance, the latter’s party said on X.</p>\n<p>“The prime minister thanked PPP Chairman Bilawal Bhutto-Zardari for praising the government’s performance in his speech the previous day,” the PPP said.</p>\n    <figure class=\"media  w-full  w-fu",
-   "link": "https://www.dawn.com/news/2050109/ppp-says-pm-phoned-bilawal-thanked-him-for-appreciating-govts-performance-in-parliament-address",
-   "hours_old": 2.2
-  },
-  {
-   "source": "Dawn",
-   "title": "Megaspeed says it never authorised Chinese businessman Shuwei Shao to act on its behalf",
-   "summary": "<p>Megaspeed said on Wednesday it never authorised Chinese businessman Shuwei Shao, whom the US Justice Department (DOJ) has <a href=\"https://www.dawn.com/news/2049902/us-charges-person-working-on-behalf-of-megaspeed-with-diverting-nvidia-technology-to-china\">accused</a> of working with the Singaporean firm to divert Nvidia technology to China, to act on its behalf in any capacity.</p>\n<p>Any acti",
-   "link": "https://www.dawn.com/news/2050120/megaspeed-says-it-never-authorised-chinese-businessman-shuwei-shao-to-act-on-its-behalf",
-   "hours_old": 2.2
+   "title": "ChatGPT spots man is having stroke in chat about tech support",
+   "summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
+   "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+   "hours_old": 2.5
   },
   {
    "source": "BBC World",
-   "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
-   "summary": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
-   "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
-   "hours_old": 2.8
-  },
-  {
-   "source": "Guardian World",
-   "title": "My Brilliant Career and Tenzing lead 2027 Aacta award nominations",
-   "summary": "<p>Netflix miniseries based on Miles Franklin classic lands 16 nominations, while Tom Hiddleston drama and horror movie Leviticus dominate film categories</p><ul><li><p><a href=\"https://www.theguardian.com/lifeandstyle/2026/sep/25/saved-for-sunday-newsletter-email-signup-subscribe-guardian-australia-lifestyle-culture?CMP=cvau_sfl\">Get our weekend culture and lifestyle email</a></p></li></ul><p>Net",
-   "link": "https://www.theguardian.com/tv-and-radio/2026/dec/10/aacta-award-nominations-my-brilliant-career-tenzing-2027",
-   "hours_old": 3.0
-  },
-  {
-   "source": "Dawn",
-   "title": "Economic, consumer pessimism has worsened over past 3 months amid higher cost of living, survey finds",
-   "summary": "<p>ISLAMABAD: Economic and consumer pessimism among Pakistanis has worsened over the past three months amid a higher cost of living, with five out of six Pakistanis believing the country is headed in the wrong direction.</p>\n<p>The statistics were reported by Ipsos Pakistan in its latest survey for the fourth quarter of the current year, released on Wednesday. The findings appear in line with two ",
-   "link": "https://www.dawn.com/news/2050103/economic-consumer-pessimism-has-worsened-over-past-3-months-amid-higher-cost-of-living-survey-finds",
-   "hours_old": 3.5
+   "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+   "summary": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
+   "link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
+   "hours_old": 3.2
   },
   {
    "source": "BBC World",
-   "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-   "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-   "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-   "hours_old": 3.9
-  },
-  {
-   "source": "BBC World",
-   "title": "Iran in public shutdown over flu outbreak and gas shortages",
-   "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
-   "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-   "hours_old": 4.2
-  },
-  {
-   "source": "Dawn",
-   "title": "Sayyam’s five-for, Hammad’s half-century power Pakistan U19 to series win over England",
-   "summary": "<p>Mohammad Sayyam’s five-wicket haul and a fluent half-century by debutant Hammad Asif guided Pakistan U-19 to a commanding 119-run victory over England U-19 in the third one-day match at the Rawalpindi Cricket Stadium on Wednesday.</p>\n<p>The victory gave Pakistan a 2-0 unassailable lead in the series, marking their second consecutive one-day series triumph over England. Pakistan had beaten the ",
-   "link": "https://www.dawn.com/news/2050106/sayyams-five-for-hammads-half-century-power-pakistan-u19-to-series-win-over-england",
-   "hours_old": 4.2
-  },
-  {
-   "source": "Dawn",
-   "title": "PM Shehbaz orders formulation of 'action-oriented' strategy for increasing investment",
-   "summary": "<p>Prime Minister Shehbaz Sharif on Wednesday directed the formulation of an “action-oriented” strategy within 15 days to increase investment in the country and promote industrialisation, describing investment as “essential” to strengthening the economy.</p>\n<p>According to a statement issued by the Prime Minister’s Office (PMO), the prime minister chaired a meeting in Islamabad to review the coun",
-   "link": "https://www.dawn.com/news/2050096/pm-shehbaz-orders-formulation-of-action-oriented-strategy-for-increasing-investment",
-   "hours_old": 4.3
-  },
-  {
-   "source": "Dawn",
-   "title": "Balochistan authorities dismiss Afghan Taliban's claim of cross-border airstrikes, say drone downed in Noshki",
-   "summary": "<p>Balochistan authorities on Wednesday rejected the Afghan Taliban’s claims of carrying out airstrikes in the province and damaging military installations, state broadcaster <em>Radio Pakistan</em> <a class=\"link--external\" href=\"https://www.radio.gov.pk/09-12-2026/afghan-taliban-regimes-claim-of-airstrikes-in-nushki-termed-baseless\" rel=\"noopener noreferrer\" target=\"_blank\">reported</a>.</p>\n<p>",
-   "link": "https://www.dawn.com/news/2050097/balochistan-authorities-dismiss-afghan-talibans-claim-of-cross-border-airstrikes-say-drone-downed-in-noshki",
-   "hours_old": 4.4
-  },
-  {
-   "source": "Dawn",
-   "title": "Naqvi urges political parties to reach consensus on system reset, work towards ‘win-win situation’",
-   "summary": "<p>Interior Minister Mohsin Naqvi on Wednesday doubled down on his proposal to create new administrative units, calling on political parties to reach consensus on the matter and pave the way toward a “win-win situation”.</p>\n<p>He was addressing a ceremony organised by the Islamabad High Court Bar Association in the capital.</p>\n<p>Over the past few months, Naqvi has whipped up a <a href=\"https://",
-   "link": "https://www.dawn.com/news/2050088/naqvi-urges-political-parties-to-reach-consensus-on-system-reset-work-towards-win-win-situation",
-   "hours_old": 4.4
-  },
-  {
-   "source": "Dawn",
-   "title": "IHC orders Bushra Bibi's medical re-examination, directs inclusion of five more doctors in medical board",
-   "summary": "<p>ISLAMABAD: The Islamabad High Court (IHC) on Wednesday ordered a comprehensive medical re-examination of former prime minister Imran Khan’s wife, Bushra Bibi, at Adiala jail and directed that five additional doctors, including specialists in ophthalmology, neurology and gynaecology, be added to the medical board.</p>\n<p>IHC Chief Justice Muhammad Sarfraz Dogar directed the board to examine Bush",
-   "link": "https://www.dawn.com/news/2050089/ihc-orders-bushra-bibis-medical-re-examination-directs-inclusion-of-five-more-doctors-in-medical-board",
-   "hours_old": 5.0
-  },
-  {
-   "source": "BBC World",
-   "title": "TikTok first company to be fined under Australia's social media ban",
-   "summary": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
-   "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-   "hours_old": 6.0
-  },
-  {
-   "source": "Guardian World",
-   "title": "Experts alarmed over Harvard manager’s ‘propaganda’ role for Rwanda-backed rebel movement",
-   "summary": "<p>Bojana Coulibaly’s activities championing Rwanda-backed M23, which is accused of war crimes in the Democratic Republic of the Congo, drew concerns for years. Harvard said she has left the university</p><p><em><strong>This story was supported by the Pulitzer Center</strong>.</em></p><p><a href=\"https://www.theguardian.com/education/harvard-university\">Harvard University</a> has for years been wa",
-   "link": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
-   "hours_old": 6.0
-  },
-  {
-   "source": "Guardian World",
-   "title": "Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’",
-   "summary": "<p>Abdalla Hamdok, ousted in 2021 coup, highlights risk of a state collapse, warning ‘all the world has experienced from terrorists before would be a drop in the ocean’</p><p>The former prime minister of Sudan has called for international leaders to focus attention on ending the war in their own national interests, warning that the country faces becoming a global security risk as a “failed state”.",
-   "link": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees",
-   "hours_old": 6.0
-  },
-  {
-   "source": "BBC World",
-   "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-   "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
-   "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-   "hours_old": 6.5
+   "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+   "summary": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory.",
+   "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+   "hours_old": 4.9
   },
   {
    "source": "Tribune",
-   "title": "Pakistan, ADB sign $500m loan agreement to strengthen climate, disaster resilience",
-   "summary": "ADB Country Director Emma Fan says the loan would enable the govt to access funds rapidly in event of a catastrophe",
-   "link": "https://tribune.com.pk/story/2644752/pakistan-adb-sign-500m-loan-agreement-to-strengthen-climate-disaster-resilience",
-   "hours_old": 7.5
+   "title": "Pakistan, UK hold inaugural round of bilateral political dialogue mechanism in Islamabad",
+   "summary": "Both countries agree to institutionalise their bilateral political dialogue as an annual mechanism",
+   "link": "https://tribune.com.pk/story/2644954/pakistan-uk-hold-inaugural-round-of-bilateral-political-dialogue-mechanism-in-islamabad",
+   "hours_old": 6.5
   },
   {
    "source": "Guardian World",
-   "title": "Changes to Australia’s building code could lead to hotter homes and higher bills, housing advocates warn",
-   "summary": "<p>Proposed changes to energy efficiency and accessibility rules to speed up new housing builds could hit renters hardest</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">daily political email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast<",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/09/building-code-ncc-changes-energy-efficiency-disability-access-australia",
+   "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
+   "summary": "<p>Africa minister Kirsty McNeill says report shows hunger has become ‘a deliberate tactic inflicted on innocent civilians’</p><p>The use of starvation as a weapon of war in Sudan is “an affront to our shared humanity”, the UK’s Africa minister, Kirsty McNeill, has said after studying a report on the conflict.</p><p>The investigation by the Centre for Information Resilience (CIR) blames the govern",
+   "link": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
+   "hours_old": 6.6
+  },
+  {
+   "source": "BBC World",
+   "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+   "summary": "The airport is now warning passengers to be on alert for scam calls or emails.",
+   "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
+   "hours_old": 7.2
+  },
+  {
+   "source": "BBC World",
+   "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+   "summary": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
+   "link": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
+   "hours_old": 7.3
+  },
+  {
+   "source": "BBC World",
+   "title": "Kenya's capital risks running out of water by April 2027 if rains fail",
+   "summary": "Nairobi Water warns of 'Day Zero' as it introduces new rationing for residents of Kenya's capital.",
+   "link": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss",
+   "hours_old": 7.3
+  },
+  {
+   "source": "Guardian World",
+   "title": "Chileans turn on far-right president who took power after election landslide",
+   "summary": "<p>José Antonio Kast’s poll ratings have plunged amid anger over rising fuel prices and public spending cuts</p><ul><li><p><a href=\"https://www.theguardian.com/world/2026/dec/06/latin-america-rightwing-surge-orange-tide-falters-trumpism\">Breaking the wave? Latin America’s ‘orange’ tide of Trumpism turns sallow</a></p></li></ul><p>Eight months after taking office on the back of a landslide electora",
+   "link": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
    "hours_old": 7.6
   },
   {
    "source": "Tribune",
-   "title": "Pakistan ready to facilitate further Washington-Tehran exchanges, PM reiterates in meeting with US official",
-   "summary": "US Under Secretary Allison meets PM Shehbaz; stresses need for close Pakistan-US cooperation in counterterrorism",
-   "link": "https://tribune.com.pk/story/2644749/pakistan-ready-to-facilitate-further-washington-tehran-exchanges-pm-reiterates",
-   "hours_old": 8.2
+   "title": "Uzma Khan seeks FIR against former Adiala superintendent for Imran Khan's vision loss",
+   "summary": "Says Anjum ignored Imran's repeated complaints about his deteriorating eyesight, failed to provide timely specialist",
+   "link": "https://tribune.com.pk/story/2644950/uzma-khan-seeks-fir-against-former-adiala-sho-for-imran-khans-vision-loss",
+   "hours_old": 7.7
   },
   {
    "source": "Tribune",
-   "title": "Fact Check: Viral video does not show alleged Afghan Taliban attack in Balochistan's Noshki",
-   "summary": "Video is old, unrelated to current tensions between Pakistan and Afghanistan",
-   "link": "https://tribune.com.pk/story/2644748/fact-check-viral-video-does-not-show-alleged-afghan-taliban-attack-in-balochistans-noshki",
+   "title": "Humanoid robot soldier wows China air show, but combat use may be years away",
+   "summary": "Norinco's prototype robot was shown ducking and belly-crawling at the Zhuhai air show",
+   "link": "https://tribune.com.pk/story/2644947/humanoid-robot-soldier-wows-china-air-show-but-combat-use-may-be-years-away",
+   "hours_old": 7.9
+  },
+  {
+   "source": "BBC World",
+   "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+   "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
+   "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
    "hours_old": 8.4
   },
   {
-   "source": "Tribune",
-   "title": "Transparency International survey finds declining perception of corruption in key sectors",
-   "summary": "Survey highlights improved views of institutional performance, growing support for governance reforms",
-   "link": "https://tribune.com.pk/story/2644746/transparency-international-survey-finds-declining-perception-of-corruption-in-key-sectors",
-   "hours_old": 9.3
-  },
-  {
-   "source": "Guardian World",
-   "title": "‘People are desperate for truth-telling’: Labor figures urge Albanese to stand by Uluru pledge",
-   "summary": "<p><strong>Exclusive:</strong> Linda Burney says ‘there is absolutely a place’ for truth-telling process despite failure of voice referendum</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">daily political email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/09/truth-telling-indigenous-australians-linda-burney-albanese-voice-to-parliament-ntwnfb",
-   "hours_old": 9.7
+   "source": "BBC World",
+   "title": "Elephants join search for Indian tiger on the loose for six days",
+   "summary": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India.",
+   "link": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
+   "hours_old": 8.7
   },
   {
    "source": "Tribune",
-   "title": "Fact Check: Viral video does not show Houthi missile strike on Riyadh's Kingdom Tower",
-   "summary": "Footage of alleged aftermath of Houthi missile strike which injured at least 13 is AI-generated",
-   "link": "https://tribune.com.pk/story/2644741/fact-check-viral-video-does-not-show-houthi-missile-strike-on-riyadhs-kingdom-tower",
+   "title": "Anthropic CEO Dario Amodei: TIME's 2026 Person of the Year",
+   "summary": "Former OpenAI research chief co-founded Anthropic in 2021, now valued at over $1.5 trillion",
+   "link": "https://tribune.com.pk/story/2644938/anthropic-ceo-dario-amodei-times-2026-person-of-the-year",
+   "hours_old": 9.4
+  },
+  {
+   "source": "Tribune",
+   "title": "Multi-sector cooperation in focus during Pak-US Bilateral Political Consultations",
+   "summary": "Allison Hooker holds separate meetings with DPM Dar, Foreign Secretary Asim Iftikhar Ahmad",
+   "link": "https://tribune.com.pk/story/2644931/pak-us-bilateral-political-consultations-kickstart-after-5-year-hiatus",
    "hours_old": 10.5
   },
   {
-   "source": "Guardian World",
-   "title": "‘Extremist’ Polish group accused of ‘witch-hunt’ against abortion and LGBTQ rights groups in Africa",
-   "summary": "<p>As it opens an office in Tanzania, Ordo Iuris has issued a ‘hitlist’ survey asking for names of rights organisations across 32 African countries</p><p>An “extremist” legal organisation from Europe has registered a branch in Tanzania, joining a growing movement of religious conservative groups from the west looking to influence lawmakers across the African continent.</p><p>As one of its first ac",
-   "link": "https://www.theguardian.com/global-development/2026/dec/09/polish-religious-conservative-africa-tanzania-ordo-iuris-lgbtq-abortion-sexual-reproductive-rights",
-   "hours_old": 11.0
-  },
-  {
-   "source": "Tribune",
-   "title": "Naqvi urges political consensus on creation of new administrative units",
-   "summary": "Says Bilawal Bhutto is like a younger brother to him",
-   "link": "https://tribune.com.pk/story/2644735/naqvi-urges-political-consensus-on-creation-of-new-administrative-units",
+   "source": "BBC World",
+   "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
+   "summary": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools.",
+   "link": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
    "hours_old": 11.1
   },
   {
-   "source": "Tribune",
-   "title": "Javed Akhtar reportedly denied UAE visa despite agreeing to avoid political, religious remarks",
-   "summary": "The refusal has led to the cancellation of three literary and musical events scheduled in Dubai, Indian media says",
-   "link": "https://tribune.com.pk/story/2644729/javed-akhtar-reportedly-denied-uae-visa-despite-agreeing-to-avoid-political-religious-remarks",
-   "hours_old": 11.7
+   "source": "Guardian World",
+   "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
+   "summary": "<p>Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say</p><p>Seven leading fashion retailers, including River Island and Anthropologie, have been selling products made with real ostrich feathers labelled as fake, an investigation has found.</p><p>Campaigners said shoppers seeking to avoid animal cruelty were unwittingly supporting an indus",
+   "link": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
+   "hours_old": 12.6
   },
   {
    "source": "Guardian World",
-   "title": "CIA downplayed Havana syndrome medical findings, House committee report finds",
-   "summary": "<p>House committee’s declassified report found spy agency told medical experts to avoid using the term ‘brain injury’ but leaves unanswered the questions of the condition’s cause</p><p>A US House committee has said an investigation into the government’s handling of Havana syndrome found that intelligence officials continuously downplayed the <a href=\"https://www.theguardian.com/us-news/ng-interact",
-   "link": "https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia",
-   "hours_old": 12.0
+   "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+   "summary": "<p>Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN</p><p>The United Arab Emirates tried to “bully” a UN investigator who uncovered evidence linking the Gulf state to an arms smuggling route into Sudan, according to documents that raise fresh controversy over Lana Nusseibeh’s bid to lead the United Nations.</p><p>The documents, seen by the G",
+   "link": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
+   "hours_old": 12.6
   },
   {
    "source": "Guardian World",
-   "title": "New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules",
-   "summary": "<p>High court says current emissions reduction plan is ‘insufficient’ while lashing government for ‘vague promises’ on climate action</p><p>New Zealand’s plan to reduce greenhouse gas emissions has been declared “unlawful” because it is too weak and vague, the nation’s high court has ruled.</p><p>The New Zealand government has a legal obligation to reduce emissions and the case - the first litigat",
-   "link": "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz",
-   "hours_old": 12.5
+   "title": "Meet the toktokkie, the fog-basking beetle teaching researchers to harvest water",
+   "summary": "<p>Also known as the head-stander beetle, the toktokkie goes out at night to get water by immersing itself in fog </p><p>Nobody really likes fog, with the exception of the toktokkie or head-stander beetle. This is an unusual insect found in the coastal Namib desert of south-western Africa. And it loves fog.</p><p>At night during foggy weather, toktokkies climb up sand dunes and stand on their fore",
+   "link": "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water",
+   "hours_old": 12.6
   },
   {
    "source": "Tribune",
-   "title": "IHC orders fresh medical examination of Bushra Bibi, expands medical board",
-   "summary": "Directs medical board to visit Adiala, examine Bushra Bibi and submit its findings to the court",
-   "link": "https://tribune.com.pk/story/2644719/ihc-orders-fresh-medical-examination-of-bushra-bibi-expands-medical-board",
-   "hours_old": 13.4
+   "title": "PM Shehbaz launches national policy to end violence against women, girls",
+   "summary": "Premier reaffirms govt's commitment to protecting fundamental rights, ensuring gender equality",
+   "link": "https://tribune.com.pk/story/2644915/pm-shehbaz-launches-national-policy-to-end-violence-against-women-girls",
+   "hours_old": 12.6
   },
   {
    "source": "Tribune",
-   "title": "Balochistan govt rubbishes Afghan Taliban claim of Noshki strikes, says two drones neutralised",
-   "summary": "Noshki DC says UAV neutralised through electronic countermeasures, with no casualties or injuries reported",
-   "link": "https://tribune.com.pk/story/2644717/drone-neutralised-in-naushki-no-casualties-reported-dc",
-   "hours_old": 13.9
+   "title": "PTI, PPP set to meet on Monday amid Bilawal's call for political dialogue",
+   "summary": "Talal Chaudhry says govt's team available for talks, but negotiations should not be held for NRO",
+   "link": "https://tribune.com.pk/story/2644905/pti-ppp-set-to-meet-on-monday-amid-bilawals-call-for-political-dialogue",
+   "hours_old": 14.3
   },
   {
    "source": "Tribune",
-   "title": "Pakistan Under-19 demolish England to seal series",
-   "summary": "Hosts complete 2-0 series triumph with a thumping 119-run victory in third Youth ODI",
-   "link": "https://tribune.com.pk/story/2644708/asif-blazes-82-as-pakistan-under-19-post-270-against-england",
-   "hours_old": 14.6
+   "title": "Fact check: Viral video does not show Saudi defence minister being airlifted after Riyadh missile strike",
+   "summary": "The video is from July 2024 and appears to show an air ambulance operation in the UAE",
+   "link": "https://tribune.com.pk/story/2644906/viral-video-does-not-show-saudi-defence-minister-being-airlifted-after-riyadh-missile-strike",
+   "hours_old": 14.3
+  },
+  {
+   "source": "Tribune",
+   "title": "6 Houthi drones downed in Yemen as fighting toll nears 15,000",
+   "summary": "Saudis hit Yemen after Riyadh tower attack: Houthi media",
+   "link": "https://tribune.com.pk/story/2644893/saudis-hit-yemen-after-riyadh-tower-attack-houthi-media",
+   "hours_old": 16.1
   },
   {
    "source": "Guardian World",
-   "title": "Australian man accused of murdering Thai teenager to take stand after chaotic day in court",
-   "summary": "<p>Simon Peter Carman appeared confused as he faced court accused of murdering Tunchanok Donhomla, 17, and stuffing her body in a suitcase</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">dail",
-   "link": "https://www.theguardian.com/world/2026/dec/09/australian-simon-carman-thailand-suitcase-murder-trial-tunchanok-donhomla-ntwnfb",
-   "hours_old": 14.8
+   "title": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US",
+   "summary": "<p>Showcase of military prowess suggests Beijing is making significant technological advances despite spending much less than the US </p><p>From submarine-hunting helicopters, uncrewed fighter jets and drones of all sizes to combat humanoid robots: a formidable array of hardware from across China’s armed forces is on display this week at the country’s most important airshow.</p><p>The event in the",
+   "link": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might",
+   "hours_old": 16.7
+  },
+  {
+   "source": "Tribune",
+   "title": "Pakistan, UK elevate trade dialogue to JETCO as bilateral trade reaches £6 billion",
+   "summary": "The agreement was reached during the second Ministerial Trade Dialogue, held in London",
+   "link": "https://tribune.com.pk/story/2644883/pakistan-uk-elevate-trade-dialogue-to-jetco-as-bilateral-trade-reaches-6-billion",
+   "hours_old": 16.8
   },
   {
    "source": "Guardian World",
-   "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
-   "summary": "<p>The court filing details more than a year of conversations in which the AI bot engaged with Jesse Van Rootselaar’s fantasies of mass violence and school shootings</p><p>Chat logs quoted in a new court filing show that ChatGPT helped a teenager evade detection as she plotted one of the worst school shootings in Canada’s history.</p><p>Jesse Van Rootselaar, 18, killed her mother and 11-year-old b",
-   "link": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
-   "hours_old": 16.4
-  },
-  {
-   "source": "Tribune",
-   "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark",
-   "summary": "Attack comes after group threatened to strike Riyadh landmark",
-   "link": "https://tribune.com.pk/story/2644695/13-injured-in-houthi-attack-on-tower-in-saudi-capital",
-   "hours_old": 16.9
-  },
-  {
-   "source": "Tribune",
-   "title": "Iran's supreme leader warns of US-Israeli attempts to sow discord among Iranians",
-   "summary": "Iran says Iraq will not allow US to pressure it into sanctions, blockade",
-   "link": "https://tribune.com.pk/story/2644694/qatar-sends-letters-to-un-security-council-over-lng-tanker-strike-it-blames-on-iran",
+   "title": "US seismologist was put on ‘secret’ trial in China because he is American, wife says",
+   "summary": "<p>Trump and Xi have discussed Youlin Chen, who has studied underground nuclear tests, twice this year with the US leader expected to raise his case again at the G20</p><p></p><p>China has put an American seismologist on trial despite US efforts to secure his release, his family confirmed, a move that comes before President Donald Trump is expected to meet Chinese leader Xi Jinping next week.</p><",
+   "link": "https://www.theguardian.com/world/2026/dec/10/american-citizen-youlin-chen-secret-trial-china-nuclear-research-trump-xi-jinping-meeting",
    "hours_old": 17.5
   },
   {
+   "source": "Tribune",
+   "title": "PTA again urges Netflix to suspend Indian entertainment content in Pakistan",
+   "summary": "After receiving no response on the earlier letter, PTA raises matter with Netflix's senior management",
+   "link": "https://tribune.com.pk/story/2644877/pta-again-urges-netflix-to-suspend-indian-entertainment-content-in-pakistan",
+   "hours_old": 17.8
+  },
+  {
    "source": "Guardian World",
-   "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
-   "summary": "<p>DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia’s technology to China</p><p>The US Department of Justice announced charges on Tuesday against three people it accused of conspiring to illegally divert computer servers to China that featured Nvidia’s technology.</p><p>One of the men charged, a Chinese executive, was allegedly working on behalf of Megas",
-   "link": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
-   "hours_old": 20.9
+   "title": "Fiji and Papua New Guinea droughts caused by El Niño, say scientists",
+   "summary": "<p>Rainfall has fallen by more than a quarter leaving about 2 million people in need of humanitarian assistance</p><p>The devastating droughts afflicting Fiji and Papua New Guinea are caused by this year’s record-breaking El Niño, which has reduced rainfall by more than a quarter, a team of international scientists has found.</p><p>About 2 million people are in need of humanitarian assistance in M",
+   "link": "https://www.theguardian.com/environment/2026/dec/10/fiji-papua-new-guinea-droughts-el-nino-climate-change",
+   "hours_old": 18.6
+  },
+  {
+   "source": "Tribune",
+   "title": "US naval blockade 'choked off' more than $35b in Iranian oil revenue: CENTCOM chief",
+   "summary": "Iran prepared for both war and diplomacy, decision rests with Washington: Araghchi",
+   "link": "https://tribune.com.pk/story/2644871/democrats-introduce-ndaa-amendment-to-restrict-funding-for-trumps-military-operations-against-iran",
+   "hours_old": 19.0
+  },
+  {
+   "source": "Guardian World",
+   "title": "Colombia president says his helicopter targeted in drone attack",
+   "summary": "<p>One woman killed in incident that Abelardo de la Espriella called a ‘terrorist attack’ in the city of Pasto</p><p>Colombia’s president, Abelardo de la Espriella, claimed on Wednesday that his helicopter had been the target of a drone attack that left one person dead and another seriously injured.</p><p>In <a href=\"https://x.com/ABDELAESPRIELLA/status/2130760434651172944\">a video</a> posted on t",
+   "link": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
+   "hours_old": 19.1
   },
   {
    "source": "BBC World",
-   "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
-   "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
-   "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
-   "hours_old": 21.8
+   "title": "Chinese graduates are paying to secure office jobs - only to find they are being scammed",
+   "summary": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
+   "link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+   "hours_old": 19.5
+  },
+  {
+   "source": "Guardian World",
+   "title": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
+   "summary": "<p>Rights activists warn that civilians are caught in crossfire amid heavy shooting and drone attacks in Carrefour</p><p>Hundreds of people are fleeing the community of Carrefour on the outskirts of Haiti’s capital as local and foreign forces step up their attack against gangs that have long controlled the area, with human rights activists warning that civilians are being caught in the crossfire.<",
+   "link": "https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour",
+   "hours_old": 20.3
   },
   {
    "source": "BBC World",
-   "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-   "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
-   "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-   "hours_old": 22.1
+   "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+   "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
+   "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+   "hours_old": 23.2
   },
   {
-   "source": "BBC World",
-   "title": "World on borrowed time with AI safety, Microsoft warns",
-   "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-   "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-   "hours_old": 23.3
-  },
-  {
-   "source": "BBC World",
-   "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-   "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
-   "link": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
-   "hours_old": 23.7
+   "source": "Guardian World",
+   "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
+   "summary": "<p>First major update in two decades focuses on Ottawa’s ‘cornerstone’ relations with Europe, and underlines importance of China and India</p><p>Canada says it will no longer be “overly reliant on any one partner” in its first new foreign policy plan in two decades, which outlines a pivot away from the country’s longstanding dependence on the US after a series of threats and aggressions from its s",
+   "link": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
+   "hours_old": 23.5
   }
  ],
- "warnings": []
+ "warnings": [
+  "Dawn: returned ZERO entries - the feed may be dead"
+ ]
 }
