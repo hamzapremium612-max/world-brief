@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-11T18:07:08.857272+00:00",
+ "built_at": "2026-12-12T16:52:04.795540+00:00",
  "feeds": [
   "BBC World",
   "Guardian World",
@@ -8,340 +8,340 @@
  ],
  "items": [
   {
-   "source": "Dawn",
-   "title": "Trump says Russia's Putin has agreed to a holiday ceasefire",
-   "summary": "<p>Russian President Vladimir Putin has agreed to a holiday ceasefire later this month, with Moscow and Kyiv weighing additional days around the Christmas holiday, US President Donald Trump said on Friday following what he called a “very productive” call with his Russian counterpart.</p>\n<p>Putin agreed to a ceasefire in the ongoing war in Ukraine from December 31 to January 2 and from January 6 t",
-   "link": "https://www.dawn.com/news/2050591/trump-says-russias-putin-has-agreed-to-a-holiday-ceasefire",
+   "source": "BBC World",
+   "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+   "summary": "At least 11 people have been killed and more than 1,600 injured by blasts at an explosives factory, a local official has said.",
+   "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+   "hours_old": 0.1
+  },
+  {
+   "source": "BBC World",
+   "title": "Belgium's prime minister resigns after failed budget negotiations",
+   "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+   "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
    "hours_old": 0.2
   },
   {
-   "source": "Dawn",
-   "title": "IMF board to take up Pakistan's loan programmes",
-   "summary": "<p>WASHINGTON: The International Monetary Fund’s (IMF) Executive Board will review Pakistan’s loan programmes on Friday, following a <a href=\"https://www.dawn.com/news/2035602/pakistan-imf-reach-staff-level-agreement-for-12bn-tranche\">staff-level agreement</a> reached with the government in October in this regard.</p>\n<p>According to the IMF’s Executive Board <a class=\"link--external\" href=\"https:",
-   "link": "https://www.dawn.com/news/2050589/imf-board-to-take-up-pakistans-loan-programmes",
-   "hours_old": 0.5
+   "source": "Guardian World",
+   "title": "Gaza baby saved by C-section after Israeli airstrike kills mother",
+   "summary": "<p>Doctors perform emergency surgery after detecting vital signs from baby when mother’s body brought to hospital</p><p>Doctors in Gaza managed to save a baby from his mother’s womb, delivering him successfully shortly after his mother and father were killed by an Israeli airstrike on their home overnight.</p><p>Staff performed an emergency surgery to save the baby, who was not yet given a name, a",
+   "link": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother",
+   "hours_old": 0.3
+  },
+  {
+   "source": "Guardian World",
+   "title": "Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory – live",
+   "summary": "<p>Authorities say they are investigating all possible causes, including ‘sabotage’</p><ul><li><p><a href=\"https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area\">Full report from Serbia</a></p></li><li><p><a href=\"https://www.theguardian.com/world/gallery/2026/dec/12/scenes-of-devastation-after-huge-blast-at-serbian",
+   "link": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+   "hours_old": 0.4
+  },
+  {
+   "source": "Guardian World",
+   "title": "UK’s nuclear agency forced to suspend operations after cybersecurity breach",
+   "summary": "<p>UK Atomic Energy Authority confirmed incident on Friday, but it is yet to disclose cause or potential perpetrator</p><p>The UK’s nuclear research agency has confirmed a cybersecurity breach, the latest in a spate of cyber attacks on government, political and company systems.</p><p>The UK Atomic Energy Authority discovered a breach earlier this week, forcing it to suspend a range of its operatio",
+   "link": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach",
+   "hours_old": 0.4
   },
   {
    "source": "Dawn",
-   "title": "Govt lowers petrol rate by Rs2 per litre, diesel price by Rs4 per litre",
-   "summary": "<div class=\"raw-html-embed-wrapper\" style=\"width: 100%;\">\n<div class=\"fpw-root\"><div class=\"fpw-header\"><div class=\"fpw-title\"></div><div class=\"fpw-sub\">&amp;</div></div><div class=\"fpw-legend\"><span class=\"fpw-li\"><span class=\"fpw-dot fpw-dot--navy\"></span></span><span class=\"fpw-li\"><span class=\"fpw-dot fpw-dot--red fpw-dot--dash\"></span></span><span class=\"fpw-li\"><span class=\"fpw-dot fpw-dot-",
-   "link": "https://www.dawn.com/news/2050588/govt-lowers-petrol-rate-by-rs2-per-litre-diesel-price-by-rs4-per-litre",
-   "hours_old": 1.0
+   "title": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say",
+   "summary": "<p>An infant was delivered by emergency caesarean at a Gaza hospital overnight after the child’s parents were killed in an Israeli air strike, according to a doctor at the hospital.</p>\n<p>Nabil Abu Gharara, a neonatologist at Nasser Hospital in southern Gaza, where the infant was born, said on Saturday that the mother had been in her ninth month of pregnancy when she was killed.</p>\n<p>He said me",
+   "link": "https://www.dawn.com/news/2050781/gazan-infant-delivered-by-c-section-after-israeli-strike-kills-mother-medics-say",
+   "hours_old": 1.5
+  },
+  {
+   "source": "Guardian World",
+   "title": "Catalan separatist leader returns to Spain after nine years in exile",
+   "summary": "<p>Carles Puigdemont reiterates call for an independent Catalonia as he is greeted by thousands of supporters</p><p>Carles Puigdemont, the leader of Catalonia’s failed attempt at independence in 2017, returned to Spain after nine years in exile and reiterated his call for an independent Catalonia.</p><p>Puigdemont had been given amnesty and was greeted on Saturday by thousands of supporters waving",
+   "link": "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile",
+   "hours_old": 2.0
+  },
+  {
+   "source": "Dawn",
+   "title": "Man arrested for allegedly hoisting nationalist party flags on Quaid-i-Azam monument in Karachi's Clifton",
+   "summary": "<p>KARACHI: Police on Saturday claimed to have arrested a man for allegedly hoisting the flags of a nationalist party on the monument of Quaid-i-Azam Mohammad Ali Jinnah in Clifton on Dec 6 during Sindhi Culture Day celebrations.</p>\n<p>Boat Basin police had <a href=\"https://www.dawn.com/news/2049678\">registered </a>a case on Monday, invoking Section 123-B (defiling or unauthorisedly removing the ",
+   "link": "https://www.dawn.com/news/2050777/man-arrested-for-allegedly-hoisting-nationalist-party-flags-on-quaid-i-azam-monument-in-karachis-clifton",
+   "hours_old": 2.0
   },
   {
    "source": "BBC World",
-   "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-   "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
-   "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-   "hours_old": 1.1
+   "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+   "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+   "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+   "hours_old": 2.5
   },
   {
-   "source": "BBC World",
-   "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
-   "summary": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
-   "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
-   "hours_old": 1.4
-  },
-  {
-   "source": "Dawn",
-   "title": "US says 2 killed in strike on alleged drug-smuggling vessel in Pacific",
-   "summary": "<p>The US military said it killed two people in a strike on a vessel in the eastern Pacific Ocean on Friday, the latest lethal attack in a campaign against alleged drug-smuggling boats.</p>\n<p>The strike targeted “a low-profile vessel operating along established narco-trafficking routes,” US Southern Command (Southcom) said in a post on X.</p>\n<p>“Confirmed intelligence revealed the vessel’s activ",
-   "link": "https://www.dawn.com/news/2050586/us-says-2-killed-in-strike-on-alleged-drug-smuggling-vessel-in-pacific",
-   "hours_old": 1.7
+   "source": "Guardian World",
+   "title": "Huge blast at Serbian explosives factory kills at least 11 people",
+   "summary": "<p>More than 1,600 injured after explosion rips through homes in industrial area near Belgrade</p><ul><li><p><a href=\"https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates\">Europe live – latest updates</a></p></li></ul><p>A powerful blast at a Serbian explosives factory has killed at least 11 people and injured more than 1,6",
+   "link": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+   "hours_old": 2.6
   },
   {
    "source": "Dawn",
-   "title": "Chinese doctors help Pakistani woman deliver twins after premature labour at Guangzhou airport: report",
-   "summary": "<p>Chinese doctors successfully helped a Pakistani woman deliver twins after she went into unexpected premature labour at an airport in southern China earlier this month, overcoming the language barrier by contacting her husband to translate their instructions over the phone, Chinese media outlets reported on Friday.</p>\n<p>According to <a class=\"link--external\" href=\"https://www.globaltimes.cn/pa",
-   "link": "https://www.dawn.com/news/2050582/chinese-doctors-help-pakistani-woman-deliver-twins-after-premature-labour-at-guangzhou-airport-report",
-   "hours_old": 2.1
-  },
-  {
-   "source": "Dawn",
-   "title": "PPP irked after Khawaja Asif accuses party of 'blackmailing' govt",
-   "summary": "<p>Just as things appeared to be on the mend for the PML-N and the PPP, Defence Minister Khawaja Asif remarks regarding the latter allegedly blocking of a move by another ally in the ruling coalition — the Muttahida Qaumi Movement-Pakistan (MQM-P) — in the National Assembly ignited a fresh quarrel.</p>\n<p>According to the NA agenda for Wednesday, lawmakers from the MQM-P were scheduled to raise a ",
-   "link": "https://www.dawn.com/news/2050575/ppp-irked-after-khawaja-asif-accuses-party-of-blackmailing-govt",
-   "hours_old": 2.2
-  },
-  {
-   "source": "Dawn",
-   "title": "New Israel government reinstates military detention for violent West Bank settlers",
-   "summary": "<p>The new government of Gadi Eisenkot, which promised to bring order to the occupied West Bank, said on Friday it would reinstate military detention for Israeli settlers committing violence in the Palestinian territory.</p>\n<p>Eisenkot, a former general, had repeatedly denounced <a href=\"https://www.dawn.com/news/2048332\">violence</a> committed with near impunity by extremist settlers under forme",
-   "link": "https://www.dawn.com/news/2050581/new-israel-government-reinstates-military-detention-for-violent-west-bank-settlers",
+   "title": "CTD claims 3 TTP terrorists planning to target sensitive institutions arrested in Karachi",
+   "summary": "<p>KARACHI: The Counter-Terrorism Department (CTD) on Saturday claimed to have arrested three suspected terrorists linked with the outlawed Tehreek-i-Taliban Pakistan (TTP), who were allegedly sent by a senior figure based in Afghanistan to carry out an attack in Karachi.</p>\n<p>A CTD spokesperson said that the three suspects, who were also wanted by Khyber Pakhtunkhwa police, were identified as B",
+   "link": "https://www.dawn.com/news/2050775/ctd-claims-3-ttp-terrorists-planning-to-target-sensitive-institutions-arrested-in-karachi",
    "hours_old": 2.6
   },
   {
    "source": "BBC World",
-   "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-   "summary": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
-   "link": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
+   "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+   "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
+   "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+   "hours_old": 2.9
+  },
+  {
+   "source": "Guardian World",
+   "title": "Man arrested on suspicion of trying to kidnap three-year-old girl in south London",
+   "summary": "<p>The 24-year-old was detained under Mental Health Act after CCTV footage showed man trying to abduct child in Streatham</p><p>A 24-year-old man has been detained under the Mental Health Act on suspicion of attempting to kidnap a three-year-old girl in south London.</p><p>The Metropolitan police said the man was arrested on Friday evening at an address in Greenwich. He was released on bail and re",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/12/man-arrested-on-suspicion-of-trying-to-kidnap-three-year-old-girl-in-south-london",
    "hours_old": 2.9
   },
   {
    "source": "Dawn",
-   "title": "Short-term inflation clocks in at 9.78pc",
-   "summary": "<p>ISLAMABAD: Short-term inflation was recorded at 9.78 per cent year-on-year in the week ending on Dec 10, owing to high prices of wheat flour and energy products, according to <a class=\"link--external\" href=\"https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI-Executive-Summary-Report_10.12.2026.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">official data</a> released by the Pakistan Bureau of ",
-   "link": "https://www.dawn.com/news/2050579/short-term-inflation-clocks-in-at-978pc",
-   "hours_old": 3.6
+   "title": "Serbia blasts toll rises to 11 dead, more than 1,600 injured",
+   "summary": "<p>Massive explosions at a factory outside Serbia’s capital, Belgrade, on Saturday killed at least 11 people and injured more than 1,600, the government said in an updated provisional toll.</p>\n<p>“The latest information we have from an hour ago is that 1,642 people are recorded as injured and 11 deaths are confirmed as of now,” said Luka Causic, the official for emergency response at the interior",
+   "link": "https://www.dawn.com/news/2050759/serbia-blasts-toll-rises-to-11-dead-more-than-1600-injured",
+   "hours_old": 3.0
   },
   {
-   "source": "BBC World",
-   "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
-   "summary": "Brig Gen Serhiy Sirchenko is the highest-ranking Ukrainian soldier figure killed for 12 years, in a series of deadly attacks on Ukraine.",
-   "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-   "hours_old": 3.7
+   "source": "Guardian World",
+   "title": "£90bn of water firms’ debts could be reclassified as UK government’s",
+   "summary": "<p>Move would remove reason for avoiding full-blown nationalisation of sector in England and Wales, say campaigners</p><p>The UK’s statistics agency is considering whether to reclassify more than £90bn-worth of liabilities owed by English and Welsh water companies as public debt, even before Andy Burnham announces his plans for the sector.</p><p>In a little-noticed announcement about its “forward ",
+   "link": "https://www.theguardian.com/business/2026/dec/12/90bn-of-water-firms-debts-could-be-reclassified-as-uk-governments",
+   "hours_old": 3.4
   },
   {
    "source": "Dawn",
-   "title": "Bilawal reiterates objection to referendum on new provinces, says move akin to 'embracing dictatorship'",
-   "summary": "<p>PPP Chairman Bilawal Bhutto-Zardari on Friday reiterated his party’s opposition to holding a referendum on the creation of new provinces, saying it would amount to “accepting a full-fledged dictatorship”.</p>\n<p>He made the remarks in an interview with journalist Hamid Mir on the YouTube channel ‘Hamid Mir Exclusive’.</p>\n<p>Over the past few months, Interior Minister Mohsin Naqvi has whipped u",
-   "link": "https://www.dawn.com/news/2050569/bilawal-reiterates-objection-to-referendum-on-new-provinces-says-move-akin-to-embracing-dictatorship",
+   "title": "Khawaja Asif expressed his 'weakness', says Murad on minister’s claim of PPP blackmailing govt",
+   "summary": "<p>Sindh Chief Minister Murad Ali Shah on Saturday hit back at Defence Minister Khawaja Asif, saying he should not have “expressed his weakness” by accusing the PPP of blackmailing the PML-N-led government in the Centre.</p>\n<p>In an interview with a television channel this week, Asif <a href=\"https://www.dawn.com/news/2050575\">accused the PPP of blackmailing the government</a> to sabotage a move ",
+   "link": "https://www.dawn.com/news/2050753/khawaja-asif-expressed-his-weakness-says-murad-on-ministers-claim-of-ppp-blackmailing-govt",
+   "hours_old": 3.5
+  },
+  {
+   "source": "Guardian World",
+   "title": "‘Windmills of shame’: what does far-right win mean for green agenda in Germany and beyond?",
+   "summary": "<p>The AfD in Saxony-Anhalt says it ‘rejects globalist climate ideology’, but it may not be able to go as far as it wishes</p><p>For over a century, the stacks at the Leuna works have belched putrid fumes as engineers forged synthetic fuels from lignite and refined crude oil into chemicals. Now, the coal depot stores wood sourced sustainably from local forests, and a world-first biorefinery makes ",
+   "link": "https://www.theguardian.com/world/2026/dec/12/what-does-far-right-afd-win-mean-green-agenda-germany",
    "hours_old": 3.9
   },
   {
    "source": "Dawn",
-   "title": "In meeting with US diplomat, Naqvi says terrorist outfits operating from Afghanistan pose global threat",
-   "summary": "<p>ISLAMABAD: Interior Minister Mohsin Naqvi said on Friday that 25 terrorist organisations, including the banned Baloch Liberation Army and Tehreek-i-Taliban Pakistan, were operating from Afghanistan, warning that their nexus could lead to a major catastrophe for the world.</p>\n<p>He made the comments during a meeting with US Under Secretary of State for Political Affairs Allison Hooker, who is c",
-   "link": "https://www.dawn.com/news/2050577/in-meeting-with-us-diplomat-naqvi-says-terrorist-outfits-operating-from-afghanistan-pose-global-threat",
-   "hours_old": 4.3
+   "title": "Punjab CM takes exception to governor notifying members of Aitchison College’s BoG",
+   "summary": "<p>LAHORE: Punjab Chief Minister Maryam Nawaz on Saturday took exception to the issuance of the reconstituted list of board of governors (BoG) for Aitchison College by the secretariat of Governor Sardar Saleem Haider Khan, terming it “illegal and a desperate attempt to sabotage the affairs of a premier educational institution through unconstitutional procedure and malafide designs”.</p>\n<p>Earlier",
+   "link": "https://www.dawn.com/news/2050771/punjab-cm-takes-exception-to-governor-notifying-members-of-aitchison-colleges-bog",
+   "hours_old": 4.0
   },
   {
-   "source": "Guardian World",
-   "title": "French journalist accused of making up visit to North Korea for new book",
-   "summary": "<p>Anne-Isabelle Tollet faces scrutiny over account of running in Pyongyang marathon after experts cast doubt on trip</p><p>A French journalist is facing scrutiny after claims that her new book about travelling to North Korea to participate in the <a href=\"https://www.theguardian.com/sport/gallery/2014/apr/16/pyongyang-marathon-in-pictures\">Pyongyang marathon</a> is a false account and that she di",
-   "link": "https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon",
+   "source": "BBC World",
+   "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+   "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+   "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+   "hours_old": 4.1
+  },
+  {
+   "source": "Dawn",
+   "title": "Anthony Joshua says still needs 'to prove a lot' despite defeating Tyson Fury",
+   "summary": "<p>Anthony Joshua said he still had plenty to prove after beating Tyson Fury in their long-awaited “Battle of Britain” in Cardiff early Saturday.</p>\n<p>Joshua triumphed via a majority decision, winning 114-114, 116-112, 116-112 to become a three-time world champion as he took the vacant WBA “super” heavyweight title.</p>\n<p>A capacity crowd of over 74,000 at the Principality Stadium provided a sp",
+   "link": "https://www.dawn.com/news/2050772/anthony-joshua-says-still-needs-to-prove-a-lot-despite-defeating-tyson-fury",
+   "hours_old": 4.4
+  },
+  {
+   "source": "Dawn",
+   "title": "'No more agent mafia': Overseas Nadra, passport desks to shift routine services online from Jan 1",
+   "summary": "<p>Interior Minister Mohsin Naqvi on Saturday announced that all National Database and Registration Authority (Nadra) and passport offices abroad would stop offering routine services from Jan 1, 2027, with the services made available online.</p>\n<p>In a post on X, Naqvi wrote that the authorities received numerous complaints from overseas Pakistanis across different countries regarding the “agent ",
+   "link": "https://www.dawn.com/news/2050758/no-more-agent-mafia-overseas-nadra-passport-desks-to-shift-routine-services-online-from-jan-1",
    "hours_old": 4.6
   },
   {
    "source": "Guardian World",
-   "title": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
-   "summary": "<p>Department store says customer data stolen as intelligence agency boss claims ‘literally hundreds of criminal cyber actors involved’ in attacks across Australia</p><ul><li><p><a href=\"https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates\">LIVE: Australia cyber-attacks – latest news and",
-   "link": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
+   "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+   "summary": "<p>Former national basketball team player and married couple among those killed in series of strikes </p><p>Israeli strikes have killed 10 Palestinians in Gaza, including a former national basketball team player and a married couple, according to local and medical sources.</p><p>The strikes came on Gadi Eisenkot’s first full day as Israel’s prime minister after the Knesset voted 58 to 50 to approv",
+   "link": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
    "hours_old": 5.0
   },
   {
-   "source": "Dawn",
-   "title": "Pak-Afghan border crossings to remain closed until security improves, minister tells Senate",
-   "summary": "<p>ISLAMABAD: Parliamentary Affairs Minister Tariq Fazal Chaudhry on Friday ruled out the reopening of Pakistan-Afghanistan border crossings unless there was an improvement in the security situation, but acknowledged that the closures had badly affected bilateral trade.</p>\n<p>“Pakistan will not reopen its border crossings with Afghanistan, including those in Balochistan, unless the security situa",
-   "link": "https://www.dawn.com/news/2050553/pak-afghan-border-crossings-to-remain-closed-until-security-improves-minister-tells-senate",
-   "hours_old": 5.1
-  },
-  {
-   "source": "Dawn",
-   "title": "'I regret nothing,' says 80-year-old who slapped French billionaire",
-   "summary": "<p>A railway expert who dreamt of building a transnational railway in Africa has said he did not regret spontaneously <a href=\"https://www.dawn.com/news/2049681\">slapping</a> French billionaire Vincent Bolloré outside a Paris courthouse this week.</p>\n<p>“It was not premeditated,” Michel Bosio told <em>AFP</em> on Thursday.</p>\n<p>“But it was the only way to bring renewed attention to a case that ",
-   "link": "https://www.dawn.com/news/2050571/i-regret-nothing-says-80-year-old-who-slapped-french-billionaire",
+   "source": "BBC World",
+   "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+   "summary": "A number of people are dead and hundreds injured, local officials say.",
+   "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
    "hours_old": 5.3
   },
   {
    "source": "BBC World",
-   "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
-   "summary": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.",
-   "link": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
+   "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+   "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+   "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
    "hours_old": 5.6
   },
   {
-   "source": "Guardian World",
-   "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
-   "summary": "<p>Money, reportedly shipped in airplanes, is from Venezuelan oil sales after US took over financial management</p><p>The US government shipped more than half a billion dollars in cash to Venezuela’s central bank from July to September 2026 after taking control of the country’s oil revenues following the capture of President Nicolás Maduro. A person familiar with the operation said the cash was sh",
-   "link": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
-   "hours_old": 6.1
+   "source": "Dawn",
+   "title": "PM Shehbaz says maritime security linked to economic security",
+   "summary": "<p>Prime Minister Shehbaz Sharif on Saturday underscored that maritime security was linked to economic security and integral to a secure, prosperous and economically resilient Pakistan.</p>\n<p>The prime minister’s remarks came as he addressed the 9th Maritime Security Workshop at the Pakistan Navy War College in Lahore.</p>\n    <figure class=\"media  w-full  w-full  media--  media--embed  media--un",
+   "link": "https://www.dawn.com/news/2050766/pm-shehbaz-says-maritime-security-linked-to-economic-security",
+   "hours_old": 5.7
+  },
+  {
+   "source": "Dawn",
+   "title": "Cop martyred, child injured as gunmen attack polio security team in KP's Bajaur",
+   "summary": "<p>BAJAUR: A police constable guarding a polio vaccination team was shot dead by unidentified gunmen in Khyber Pakhtunkhwa’s Bajaur district on Saturday, while a child was also wounded in the attack, police said.</p>\n<p>The incident came as Saturday marked the first day of a <a href=\"https://www.dawn.com/news/2050387\">four-day anti-polio campaign</a> in KP. Authorities had made strict security arr",
+   "link": "https://www.dawn.com/news/2050754/cop-martyred-child-injured-as-gunmen-attack-polio-security-team-in-kps-bajaur",
+   "hours_old": 5.8
   },
   {
    "source": "Tribune",
-   "title": "Govt cuts petrol price by Rs2, HSD by Rs4 per litre till Dec14",
-   "summary": "Petrol will now cost Rs313 per litre, while high-speed diesel will be priced at Rs328 per litre for next three days",
-   "link": "https://tribune.com.pk/story/2645109/govt-govt-cuts-petrol-price-by-rs2-hsd-by-rs4-per-litre-till-dec14",
-   "hours_old": 6.1
+   "title": "PTI nominates 3-member committee to seek end to governor’s rule, emergency",
+   "summary": "Barrister Gohar Ali Khan, Senator Pir Noorul Haq Qadri and Ali Amin Khan Gandapur to represent PTI in consultations",
+   "link": "https://tribune.com.pk/story/2645239/pti-nominates-3-member-committee-to-seek-end-to-governors-rule-emergency",
+   "hours_old": 7.2
   },
   {
-   "source": "Guardian World",
-   "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
-   "summary": "<p>Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekers</p><p>Eritrea has condemned the UK’s move to suspend visas for all nationals of the east African country.</p><p>Yemane Meskel, Eritrea’s information minister, told Agence France-Presse on Friday that his country’s government did not accept forced repatriation of refugees.</p> <a href=\"https://",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
-   "hours_old": 6.3
-  },
-  {
-   "source": "BBC World",
-   "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-   "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
-   "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-   "hours_old": 6.4
-  },
-  {
-   "source": "BBC World",
-   "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-   "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-   "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-   "hours_old": 6.9
-  },
-  {
-   "source": "Guardian World",
-   "title": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
-   "summary": "<p>Zoo says one-year-old macaque died next to his beloved orangutan plushie after falling ill this week</p><p>A young macaque whose <a href=\"https://www.theguardian.com/world/2026/mar/05/punch-the-monkey-outgrowing-ikea-plushie-djungelskog\">friendship with a cuddly toy</a> stole the hearts of animal lovers around the world has died, according to the zoo in <a href=\"https://www.theguardian.com/worl",
-   "link": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
+   "source": "Tribune",
+   "title": "Japan fans mourn death of Punch, the lonely monkey, with flowers",
+   "summary": "Punch, the Japanese macaque, died aged 16 months from a suspected intestinal infection, sparking global grief",
+   "link": "https://tribune.com.pk/story/2645238/japan-fans-mourn-death-of-punch-the-lonely-monkey-with-flowers",
    "hours_old": 7.6
   },
   {
-   "source": "Guardian World",
-   "title": "Tropical cyclone in Indian Ocean makes meteorological history",
-   "summary": "<p>Bertrand sets record after intensifying in close proximity to equator despite Coriolis effect. Plus, abnormal heat in Asia</p><p>Tropical Cyclone Bertrand has emerged as something of a meteorological oddity in the Indian Ocean, becoming the northernmost major tropical cyclone ever recorded in the southern hemisphere. On Monday, it was just over 500km (310 miles) south of the equator. This is un",
-   "link": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
-   "hours_old": 8.5
+   "source": "Tribune",
+   "title": "Timeline: Major terror attacks targeting mosques, Islamic centres in Western countries",
+   "summary": "Attacks on Muslim worship sites worldwide have prompted calls for tighter security and action against hate",
+   "link": "https://tribune.com.pk/story/2645231/timeline-major-terror-attacks-targeting-mosques-islamic-centres-in-western-countries",
+   "hours_old": 8.6
   },
   {
    "source": "Tribune",
-   "title": "Pakistan and US discuss promotion of counterterrorism cooperation with view on Afghan threat",
-   "summary": "Discuss regional security, growing Afghan terror threat",
-   "link": "https://tribune.com.pk/story/2645091/pak-us-reaffirm-importance-of-sustained-counterterrorism-cooperation-with-view-on-afghan-threat",
-   "hours_old": 9.9
+   "title": "World's oldest recorded person dies at 117",
+   "summary": "Ethel Caterham was the last person born in the 1900s decade and the 10th-oldest ever recorded",
+   "link": "https://tribune.com.pk/story/2645228/worlds-oldest-recorded-person-dies-at-117",
+   "hours_old": 9.0
   },
   {
    "source": "BBC World",
-   "title": "Eritreans flee to the mountains as military call-up intensifies",
-   "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
-   "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-   "hours_old": 10.1
+   "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+   "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+   "hours_old": 9.2
   },
   {
-   "source": "Tribune",
-   "title": "MQM-P questions accusations of disloyalty over demand for new provinces",
-   "summary": "Siddiqui says party will not join any move against the government but questions its continued role in the coalition",
-   "link": "https://tribune.com.pk/story/2645085/mqm-p-questions-accusations-of-disloyalty-over-demand-for-new-provinces",
-   "hours_old": 11.1
-  },
-  {
-   "source": "Guardian World",
-   "title": "The NSW Liberals are cash-strapped and depleted but can ‘Kell-yeah’ stick?",
-   "summary": "<p>Kellie Sloane says momentum is building for the party with 100 days to the state election – but it faces an exodus of MPs and a serious lack of cash</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">daily political email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/11/nsw-liberals-kellie-sloane-coalition-state-election-polls",
-   "hours_old": 11.4
+   "source": "BBC World",
+   "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+   "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+   "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+   "hours_old": 10.8
   },
   {
    "source": "Guardian World",
-   "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
-   "summary": "<p>Deadly strike comes a day after De la Espriella survived what he said was an attempted drone attack on his helicopter</p><p>Colombian president Abelardo de la Espriella said a “devastating” government airstrike has killed 20 Farc dissidents who were working with the country’s largest drug cartel.</p><p>The operation – dubbed “Dunkirk” by the president – targeted a Gulf Clan camp in the country’",
-   "link": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
-   "hours_old": 11.7
+   "title": "Netanyahu’s fall may bring short-term relief to the Palestinians but the occupation has no end in sight",
+   "summary": "<p>Eisenkot promises meaningful change as prime minister but is unlikely to roll back the wave of illegal settlements</p><p>The ousting of Benjamin Netanyahu’s far-right government is likely to bring some immediate relief for Palestinians enduring the most intense Israeli violence, whether from <a href=\"https://www.theguardian.com/world/2026/may/02/israeli-militants-attack-west-bank-schools-settle",
+   "link": "https://www.theguardian.com/world/2026/dec/12/netanyahu-fall-eisenkot-bring-relief-palestine-but-occupation-no-end-in-sight",
+   "hours_old": 10.9
   },
   {
    "source": "Guardian World",
-   "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
-   "summary": "<p>This blog is now closed</p><ul><li><p><a href=\"https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff\">Exclusive: Woolworths cyber-attack was far greater than reported</a></p></li><li><p><a href=\"https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline\">Austra",
-   "link": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+   "title": "Heatwave warnings issued across every part of Australia as hot weather intensifies",
+   "summary": "<p>Maximum temperatures expected to reach into the 40s across NSW, Victoria, WA and the NT, with cooler weather unlikely until mid next week</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">da",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/12/heatwave-warnings-australia-hot-weather-nsw-victoria-wa-nt",
+   "hours_old": 11.2
+  },
+  {
+   "source": "Dawn",
+   "title": "Gunman bearing a swastika kills 1 at US mosque in Wisconsin, is then shot dead",
+   "summary": "<p>WASHINGTON: A heavily armed gunman with a swastika on his ballistic armour <a href=\"https://www.dawn.com/news/2050686/two-killed-in-shooting-at-islamic-centre-in-us\">opened fire</a> outside a mosque in Milwaukee, Wisconsin, on Friday, killing one person and wounding another before he was shot dead by an observer, police said.</p>\n<p>The shooting took place outside the Islamic Da’wa Centre as wo",
+   "link": "https://www.dawn.com/news/2050743/gunman-bearing-a-swastika-kills-1-at-us-mosque-in-wisconsin-is-then-shot-dead",
+   "hours_old": 11.5
+  },
+  {
+   "source": "Guardian World",
+   "title": "Who is David Lisnard, the hardliner emerging as a challenger to Marine Le Pen?",
+   "summary": "<p>The rightwing mayor of Cannes, who is rising in presidential polls, wants to cut public spending and has been likened to Argentina’s Javier Milei</p><p></p><p>He styles himself as a marathon-running, punk-loving, anti-woke and free-market radical who believes he can hold back the rise of the French far-right leader Marine Le Pen.</p><p>David Lisnard, the conservative mayor of Cannes, will hold ",
+   "link": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
    "hours_old": 11.9
   },
   {
    "source": "Tribune",
-   "title": "Pakistan, UK agree to boost trade, investment, counterterrorism and climate cooperation",
-   "summary": "Islamabad hosts inaugural Pakistan-UK Bilateral Political Dialogue; next round to take place in London in 2027",
-   "link": "https://tribune.com.pk/story/2645077/pakistan-uk-agree-to-boost-trade-investment-counterterrorism-and-climate-cooperation",
-   "hours_old": 12.1
+   "title": "Disruptions in Hormuz, Bab el-Mandeb highlight strategic importance of maritime security: PM Shehbaz",
+   "summary": "Premier stresses need to strengthen Pakistan's maritime security, economic ambitions",
+   "link": "https://tribune.com.pk/story/2645221/disruptions-in-hormuz-bab-el-mandeb-highlight-strategic-importance-of-maritime-security-pm-shehbaz",
+   "hours_old": 12.2
+  },
+  {
+   "source": "BBC World",
+   "title": "Senate passes funding bill to avert US government shutdown",
+   "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+   "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+   "hours_old": 13.0
+  },
+  {
+   "source": "Dawn",
+   "title": "IMF approves $1.2bn disbursement for Pakistan, urges reform momentum amid high economic risks",
+   "summary": "<p>The International Monetary Fund (IMF) said on Saturday it has approved the disbursement of about $1.2 billion to Pakistan after completing reviews of two lending programmes, although warning that risks to the country’s economic outlook remained high.</p>\n<p>The IMF Executive Board was set to discuss the fourth review of Pakistan’s $7bn <a href=\"https://www.dawn.com/news/1845536\"><u>Extended Fun",
+   "link": "https://www.dawn.com/news/2050661/imf-approves-12bn-disbursement-for-pakistan-urges-reform-momentum-amid-high-economic-risks",
+   "hours_old": 13.1
   },
   {
    "source": "Tribune",
-   "title": "DPM Dar seeks easier tax process to bring small traders into tax net",
-   "summary": "Govt plans phased, technology-based system to simplify tax registration, build confidence among small businesses",
-   "link": "https://tribune.com.pk/story/2645073/dpm-dar-seeks-easier-tax-process-to-bring-small-traders-into-tax-net",
-   "hours_old": 12.6
+   "title": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza",
+   "summary": "Player Musa Khaled Musa killed in an Israeli airstrike on Maghazi refugee camp",
+   "link": "https://tribune.com.pk/story/2645216/4-palestinians-including-pregnant-woman-killed-amid-israels-ongoing-gaza-cease-fire-violations",
+   "hours_old": 13.8
   },
   {
    "source": "Tribune",
-   "title": "PM Shehbaz assures business leaders of full govt support ahead of Singapore forum",
-   "summary": "Over 20 Pakistani, 50 Singaporean companies to participate in business forum on December 17",
-   "link": "https://tribune.com.pk/story/2645071/pm-shehbaz-assures-business-leaders-of-full-govt-support-ahead-of-singapore-forum",
-   "hours_old": 12.8
-  },
-  {
-   "source": "Guardian World",
-   "title": "Plain cakes and fewer parties: Santa tightens his belt in Japan amid surging prices",
-   "summary": "<p>Stores in the world’s fourth-largest economy offering cheaper versions of items that once symbolised a brief period of indulgence</p><p><a href=\"https://www.theguardian.com/world/japan\">Japan</a> is preparing for Christmas with more “Bah humbug” than “Ho, ho, ho”, as inflationary pressures take the seasonal cheer out of everything from cakes to partying.</p><p>Surging consumer prices in the wor",
-   "link": "https://www.theguardian.com/world/2026/dec/11/japan-inflation-surging-prices-food-costs-christmas",
-   "hours_old": 13.2
+   "title": "Pakistani military engineers battle rising floods to protect 150,000 in South Sudan's city of Bentiu",
+   "summary": "Report says tasks require not only physical labour but also the use of heavy machinery",
+   "link": "https://tribune.com.pk/story/2645215/pakistani-military-engineers-battle-rising-floods-to-protect-150000-in-south-sudans-city-of-bentiu",
+   "hours_old": 14.3
   },
   {
    "source": "Tribune",
-   "title": "'Bye bye, American Pie' singer Don McLean has died",
-   "summary": "US singer-songwriter has died aged 81 from heart disease complications",
-   "link": "https://tribune.com.pk/story/2645065/bye-bye-american-pie-singer-don-mclean-has-died",
-   "hours_old": 13.5
+   "title": "Instability in Strait of Hormuz, Red Sea threatens global security, Pakistan warns at UN",
+   "summary": "Ambassador reaffirms 'unwavering support' for Syrian sovereignty, calls on Israel to cease attacks",
+   "link": "https://tribune.com.pk/story/2645207/instability-in-strait-of-hormuz-red-sea-threatens-global-security-pakistan-warns-at-un",
+   "hours_old": 15.2
   },
   {
    "source": "Tribune",
-   "title": "Pak-Afghan border to remain closed until security situation improves: Tariq Fazal",
-   "summary": "Minister acknowledges economic difficulties faced by traders, farmers and communities on both sides of border",
-   "link": "https://tribune.com.pk/story/2645061/pak-afghan-border-to-remain-closed-until-security-situation-improves-tariq-fazal",
-   "hours_old": 14.0
+   "title": "US Senate passes bill to avert government shutdown, sending it to Trump",
+   "summary": "Legislation extends federal funding until March 19 after lawmakers overcome delays over daylight saving time",
+   "link": "https://tribune.com.pk/story/2645201/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump",
+   "hours_old": 16.1
   },
   {
    "source": "Tribune",
-   "title": "GTA 6 dominates The Game Awards 2026 with eight wins, including Game of the Year",
-   "summary": "GTA 6 collected awards for Best Game Direction, Best Narrative, Best Score and Music, Best Audio Design and more",
-   "link": "https://tribune.com.pk/story/2645060/gta-6-dominates-the-game-awards-2026-with-eight-wins-including-game-of-the-year",
-   "hours_old": 14.1
-  },
-  {
-   "source": "Tribune",
-   "title": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy",
-   "summary": "Eisenkot's more restrained approach may ease tensions with Washington, advance stalled Middle East negotiations",
-   "link": "https://tribune.com.pk/story/2645057/israels-new-leader-offers-trump-openings-on-gaza-iran-diplomacy",
-   "hours_old": 15.1
-  },
-  {
-   "source": "Tribune",
-   "title": "Pakistan reserves right to self-defence against cross-border terrorism emanating from Afghanistan",
-   "summary": "Envoy says over 4,700 innocent Pakistanis have lost their lives to terrorism emanating from Afghanistan in three years",
-   "link": "https://tribune.com.pk/story/2645051/pakistan-reserves-right-to-self-defence-against-cross-border-terrorism-emanating-from-afghanistan",
+   "title": "Supertanker catches fire after striking naval mine in Hormuz: Iran's IRGC",
+   "summary": "Tanker struck by unidentified projectile in Strait of Hormuz: UK maritime agency",
+   "link": "https://tribune.com.pk/story/2645200/tanker-struck-by-unidentified-projectile-in-strait-of-hormuz-uk-maritime-agency",
    "hours_old": 16.2
   },
   {
-   "source": "BBC World",
-   "title": "India-Bangladesh water treaty set to expire with no deal in sight",
-   "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
-   "link": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
-   "hours_old": 17.4
+   "source": "Tribune",
+   "title": "Yemen authorities say four killed in Houthi attack on Aden Coast Guard headquarters",
+   "summary": "Saudi civil defence says danger passed in Farasan governorate",
+   "link": "https://tribune.com.pk/story/2645199/saudi-led-coalition-intercepts-2-houthi-drones-targeting-riyadh-western-saudi-arabia",
+   "hours_old": 16.3
   },
   {
    "source": "Tribune",
-   "title": "'Butcher of Gaza': Iranian security chief says ousted Netanyahu failed like his 'backers in Washington'",
-   "summary": "Iran says two oil tankers hit naval mines in Strait of Hormuz",
-   "link": "https://tribune.com.pk/story/2645040/us-house-approves-resolution-directing-trump-to-withdraw-forces-from-hostilities-with-iran",
-   "hours_old": 18.2
+   "title": "IMF approves $1.2b tranche for Pakistan amid mounting economic risks",
+   "summary": "Pakistan secures IMF funding as lender warns of economic risks from energy prices and global uncertainty",
+   "link": "https://tribune.com.pk/story/2645198/imf-board-approves-12-billion-debt-for-pakistan",
+   "hours_old": 20.6
   },
   {
    "source": "BBC World",
-   "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
-   "summary": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
-   "link": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
-   "hours_old": 18.4
+   "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+   "summary": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
+   "link": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
+   "hours_old": 21.3
   },
   {
    "source": "BBC World",
-   "title": "Men posing as hockey players for US visas admit never playing hockey, Pakistan police say",
-   "summary": "Police in Pakistan have arrested six men who they said posed as part of a hockey team to travel to the US but were rumbled after revealing they knew little about the sport.",
-   "link": "https://www.bbc.co.uk/news/articles/cmwy50qyqydzo?at_medium=RSS&at_campaign=rss",
-   "hours_old": 19.7
-  },
-  {
-   "source": "BBC World",
-   "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-   "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
-   "link": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
-   "hours_old": 21.0
-  },
-  {
-   "source": "Guardian World",
-   "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
-   "summary": "<p>‘I know what I’m buying,’ says owner of Museo de la Moda, a fashion museum in Santiago, Chile, that acquired garment</p><p>The buyer of the $5.8m (£4.4m) “<a href=\"https://www.theguardian.com/uk-news/2026/dec/09/princess-diana-revenge-dress-auction\">revenge dress</a>” worn by Diana, Princess of Wales, has been revealed as a fashion museum in Santiago, Chile.</p><p>The Museo de la Moda confirmed",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
-   "hours_old": 21.9
-  },
-  {
-   "source": "Guardian World",
-   "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
-   "summary": "<p>Carney says agency, equivalent to UK’s MI6, will mean ‘greater strategic autonomy’ after decades relying on US</p><p>Canada will launch its first foreign spy agency amid a rupture of geopolitical alliances and has pledged to use its new powers “to determine its own destiny”.</p><p>Announcing the plan on Thursday, Mark Carney, the prime minister, said Canada was the only member of the G7 group o",
-   "link": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
-   "hours_old": 21.9
+   "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
+   "summary": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.",
+   "link": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
+   "hours_old": 23.1
   }
  ],
  "warnings": []
