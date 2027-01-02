@@ -1,5 +1,5 @@
 {
- "built_at": "2027-01-01T11:29:07.756663+00:00",
+ "built_at": "2027-01-02T09:05:07.875836+00:00",
  "feeds": [
   "BBC World",
   "Guardian World",
@@ -8,340 +8,340 @@
  ],
  "items": [
   {
+   "source": "Guardian World",
+   "title": "Trump says ‘50-50’ chance Iran’s supreme leader killed as US and Israel launch wave of attacks – live",
+   "summary": "<p>The US also said it had dropped the ‘mother of all bombs’ on an island in the strait of Hormuz</p><ul><li><p><a href=\"https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump\">Full report: US and Israel launch airstrikes against Iran</a></p></li><li><p><a href=\"https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis\">Analysis: Trump lashes out with madness ",
+   "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+   "hours_old": 0.3
+  },
+  {
    "source": "Dawn",
-   "title": "‘There will be retribution’: DG ISPR warns Afghan Taliban against harbouring terrorist groups",
-   "summary": "<p>Inter-Services Public Relations (ISPR) Director General Lieutenant General Ahmed Sharif Chaudhry has warned the Afghan Taliban of “retribution” if it continues to harbour terrorist groups on its soil.</p>\n<p>He made the remarks in an interview with <em>The Correspondent’s</em> Caitlin Doornbos, which was released on Friday. During the interview, the military spokesperson spoke of terrorism eman",
-   "link": "https://www.dawn.com/news/2055210/there-will-be-retribution-dg-ispr-warns-afghan-taliban-against-harbouring-terrorist-groups",
-   "hours_old": 0.1
+   "title": "6 dead in Bangladesh clashes in ex-PM Sheikh Hasina's home district",
+   "summary": "<p>Bangladesh’s interior minister defended the use of force against supporters of ousted prime minister Sheikh Hasina on Saturday, saying security personnel had come under attack, as clashes left six dead and dozens wounded.</p>\n<p>Authorities vowed to continue security operations following <a href=\"https://www.dawn.com/news/2052686\">Friday’s violence in Gopalganj</a>, Hasina’s home district, afte",
+   "link": "https://www.dawn.com/news/2055501/6-dead-in-bangladesh-clashes-in-ex-pm-sheikh-hasinas-home-district",
+   "hours_old": 0.3
+  },
+  {
+   "source": "Dawn",
+   "title": "Pakistan ready to 'thwart any misadventure' threatening the country, says naval chief",
+   "summary": "<p>Chief of Naval Staff Admiral Naveed Ashraf said on Saturday that Pakistan was ready to “thwart any misadventure” that threatened the country.</p>\n<p>The naval chief made the remarks at a commissioning parade for the 126th Midshipmen and 34th Short Service Commission Course at the Pakistan Naval Academy in Karachi.</p>\n<p>Addressing the ceremony, Admiral Ashraf said that the contemporary world w",
+   "link": "https://www.dawn.com/news/2055496/pakistan-ready-to-thwart-any-misadventure-threatening-the-country-says-naval-chief",
+   "hours_old": 0.5
+  },
+  {
+   "source": "Dawn",
+   "title": "US, Israel launch new strikes on Iran, restarting conflict after months-long lull",
+   "summary": "<p>The United States and Israel launched a major new round of strikes across Iran on Saturday, drawing retaliatory barrages from Tehran and reigniting the nearly year-old <a href=\"https://www.dawn.com/live/iran-israel-war\">Middle East war</a> that had hit a stalemate.</p>\n<p>Iran reported the attack killed its former chief nuclear negotiator and targeted its Fordo atomic site, while US allies in t",
+   "link": "https://www.dawn.com/news/2055445/us-israel-launch-new-strikes-on-iran-restarting-conflict-after-months-long-lull",
+   "hours_old": 0.6
   },
   {
    "source": "BBC World",
-   "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-   "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-   "hours_old": 0.4
+   "title": "What we know about US and Israel's latest strikes on Iran",
+   "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+   "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+   "hours_old": 0.7
+  },
+  {
+   "source": "Dawn",
+   "title": "30 terrorists killed in operations in Khyber Pakhtunkhwa: ISPR",
+   "summary": "<p>The military’s media affairs wing said on Saturday that 30 terrorists belonging to India-sponsored proxy <em>Fitna al Khawarij</em> were killed in operations in Khyber Pakhtunkhwa.</p>\n<p><a href=\"https://www.dawn.com/news/1849349/govt-proscribes-gul-bahadur-group-majeed-brigade#:~:text=TTP%20labelled%20as%20fitna\"><em><u>Fitna al Khawarij</u></em></a> is a term the state uses for terrorists be",
+   "link": "https://www.dawn.com/news/2055489/30-terrorists-killed-in-operations-in-khyber-pakhtunkhwa-ispr",
+   "hours_old": 1.0
+  },
+  {
+   "source": "BBC World",
+   "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+   "summary": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+   "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+   "hours_old": 2.2
+  },
+  {
+   "source": "Dawn",
+   "title": "Travis Head calls Multan Sultans’ offer ‘hugely exciting’ but prioritises family, Test cricket",
+   "summary": "<p>Australian opener Travis Head has described a reported three-year, Aud$23.2 million <a href=\"https://www.dawn.com/news/2052564\">offer </a>from Pakistan Super League (PSL) franchise Multan Sultans as a “hugely exciting opportunity”, but insists his immediate priorities remain Test cricket and family commitments.</p>\n<p>Head, speaking to reporters at the Sydney Cricket Ground ahead of the fourth ",
+   "link": "https://www.dawn.com/news/2055475/travis-head-calls-multan-sultans-offer-hugely-exciting-but-prioritises-family-test-cricket",
+   "hours_old": 2.3
+  },
+  {
+   "source": "Dawn",
+   "title": "Rat attack not ruled out as probe into newborn’s death in Khairpur continues",
+   "summary": "<p>SUKKUR: The Khairpur District Health Officer (DHO), quoting initial findings of an inquiry into the Dec 29, 2026 <a href=\"https://www.dawn.com/news/2055094\">death</a> of a newborn in the Lady Willingdon Hospital, verified the claim that there were marks of a large bleeding wound and stitches on the body’s left shoulder and arm, but did not endorse or reject the allegation that the injury was ca",
+   "link": "https://www.dawn.com/news/2055269/rat-attack-not-ruled-out-as-probe-into-newborns-death-in-khairpur-continues",
+   "hours_old": 4.0
   },
   {
    "source": "Guardian World",
-   "title": "Manhunt under way in WA after woman dies and another hospitalised following alleged attack",
-   "summary": "<p>Western Australian police are searching for Tristan Lemuel Archer, 37, in the Wagin and Dumbleyung area south of Perth</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a",
-   "link": "https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb",
-   "hours_old": 0.6
+   "title": "Perth temperature exceeds 44C as extreme heatwave grips WA and northern Australia",
+   "summary": "<p>Weather bureau warns of possible flash flooding as tropical lows develop off Queensland coast</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Perth i",
+   "link": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
+   "hours_old": 4.4
+  },
+  {
+   "source": "Dawn",
+   "title": "Hamza Shehbaz's courtesy call on Chaudhry Shujaat spurs speculations",
+   "summary": "<figure class=\"media  w-full sm:w-full  media--center    media--uneven  media--stretch\">\n        <div class=\"media__item  \"><img alt=\" PML-N&rsquo;s Hamza Shahbaz meets PML-Q President Chaudhry Shujaat and his sons, including Salik Hussain (not in the picture). Shujaat&rsquo;s support for Hamza had made his short stint as the chief minister possible in 2022. \" height=\"480\" src=\"https://i.dawn.com/",
+   "link": "https://www.dawn.com/news/2055319/hamza-shehbazs-courtesy-call-on-chaudhry-shujaat-spurs-speculations",
+   "hours_old": 4.9
+  },
+  {
+   "source": "Dawn",
+   "title": "Regional foreign ministers to meet Iranian leaders tomorrow",
+   "summary": "<p>• Talks to focus on diplomatic efforts to end Iran conflict<br />• Pakistan, India exchange prisoner and nuclear facility lists</p>\n<p>ISLAMABAD: Foreign ministers of five regional countries will meet the Iranian leadership in Tehran on Sunday (tomorrow) to advance diplomatic efforts to end the conflict involving the US, Israel and Iran, as regional tensions mount amid the possibility of renewe",
+   "link": "https://www.dawn.com/news/2055357/regional-foreign-ministers-to-meet-iranian-leaders-tomorrow",
+   "hours_old": 5.1
+  },
+  {
+   "source": "Guardian World",
+   "title": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks",
+   "summary": "<p>Australian PM steps up language criticising war, while Greens accuse US and Israel of ‘more unlawful bombing’</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li",
+   "link": "https://www.theguardian.com/australia-news/2027/jan/02/albanese-says-resumption-of-middle-east-conflict-deeply-concerning-while-calling-on-iran-to-halt-attacks-ntwnfb",
+   "hours_old": 5.2
+  },
+  {
+   "source": "Dawn",
+   "title": "Minister says new canals ‘remain in consideration’",
+   "summary": "<p>LAHORE: With the proposal to create new provinces already divi­ding opinion across the political spectrum, Minister for Water Res­ources Moeen Wattoo has revived another contentious issue: the proposed construction of new canals.</p>\n<p>In an interview with DawnNewsTV, Mr Wattoo said the canal project remained on the table. He said the earlier decision of the Indus River System Authority (Irsa)",
+   "link": "https://www.dawn.com/news/2055353/minister-says-new-canals-remain-in-consideration",
+   "hours_old": 5.4
+  },
+  {
+   "source": "BBC World",
+   "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+   "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+   "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+   "hours_old": 5.6
+  },
+  {
+   "source": "Dawn",
+   "title": "Tourists stuck, KKH blocked again as more snow forecast for GB, AJK",
+   "summary": "<p>GILGIT/MUZAF­F­ARABAD: Landslides and avalanches blocked the Karakoram Highway (KKH) again on Friday, leaving large numbers of tourists and local passengers stranded in Gilgit-Baltistan, as authorities there and in Azad Jammu and Kashmir (AJK) war­ned against unnecessary travel ahead of more snowfall.</p>\n<p>GB police said the KKH, which had reopened on Thursday, was blocked at Tatapani in Diam",
+   "link": "https://www.dawn.com/news/2055358/tourists-stuck-kkh-blocked-again-as-more-snow-forecast-for-gb-ajk",
+   "hours_old": 5.8
+  },
+  {
+   "source": "Dawn",
+   "title": "Nepra okays 11-paisa hike in base tariff",
+   "summary": "<p>ISLAMABAD: The National Electric Power Regulatory Authority (Nepra) on Friday approved a slightly higher consumer-end base tariff of about Rs33.49 per unit to help 11 distribution companies (Discos) meet their Rs3.349 trillion revenue requirement for calendar year 2027.</p>\n<p>Effective from Jan 1 to Dec 31, following the government’s formal consent, the average base tariff of Rs33.49 per unit ",
+   "link": "https://www.dawn.com/news/2055333/nepra-okays-11-paisa-hike-in-base-tariff",
+   "hours_old": 6.0
+  },
+  {
+   "source": "Dawn",
+   "title": "Ex-LHC judge seeks public input on judges’ evaluation rules",
+   "summary": "<p>• Wants 30-day public consultation on draft rules <br />• Cautions against using disposal rates as the sole performance measure</p>\n<p>ISLAMABAD: As the Judicial Commission of Pakistan (JCP) prepares to reconvene on Jan 5 to finalise rules for evaluating high court judges, a former Lahore High Court (LHC) judge has urged the forum to make the draft public and seek feedback before approval.</p>\n",
+   "link": "https://www.dawn.com/news/2055336/ex-lhc-judge-seeks-public-input-on-judges-evaluation-rules",
+   "hours_old": 6.1
+  },
+  {
+   "source": "BBC World",
+   "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+   "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+   "link": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+   "hours_old": 6.5
+  },
+  {
+   "source": "Guardian World",
+   "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+   "summary": "<p>Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant</p><ul><li><p><a href=\"https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations\">Middle East crisis – latest updates</a></p></li></ul><p>They used to call it the <a href=\"https://ww",
+   "link": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+   "hours_old": 6.7
+  },
+  {
+   "source": "BBC World",
+   "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+   "summary": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.",
+   "link": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+   "hours_old": 7.3
+  },
+  {
+   "source": "Tribune",
+   "title": "Security forces kill three terrorists in Balochistan's Mastung district: state media",
+   "summary": "Sources say large cache of weapons, ammunition recovered from terrorists",
+   "link": "https://tribune.com.pk/story/2648543/security-forces-kill-three-terrorists-in-balochistans-mastung-district-state-media",
+   "hours_old": 7.4
+  },
+  {
+   "source": "BBC World",
+   "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+   "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "hours_old": 10.7
+  },
+  {
+   "source": "Guardian World",
+   "title": "Man in custody after woman dies and another hospitalised following alleged attack in WA",
+   "summary": "<p>Public helps track down Tristan Lemuel Archer, 37, after Friday morning incident</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>A major manhunt is o",
+   "link": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
+   "hours_old": 11.1
+  },
+  {
+   "source": "BBC World",
+   "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+   "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+   "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+   "hours_old": 11.3
+  },
+  {
+   "source": "BBC World",
+   "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+   "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+   "link": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+   "hours_old": 13.2
+  },
+  {
+   "source": "Tribune",
+   "title": "Iran's Revolutionary Guards say they destroyed US Fifth Fleet infrastructure in Bahrain; no confirmation",
+   "summary": "US, Israel launch new large-scale strikes on Iran as Tehran retaliates with waves of missile attacks",
+   "link": "https://tribune.com.pk/story/2648538/us-israel-launch-fresh-strikes-on-iran",
+   "hours_old": 14.5
+  },
+  {
+   "source": "BBC World",
+   "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+   "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+   "hours_old": 14.8
+  },
+  {
+   "source": "BBC World",
+   "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+   "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+   "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+   "hours_old": 15.5
+  },
+  {
+   "source": "BBC World",
+   "title": "Inside Havana shipyard targeted by US strikes",
+   "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+   "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+   "hours_old": 15.9
+  },
+  {
+   "source": "Tribune",
+   "title": "R4, Qatar FMs to explore exit from US-Iran deadlock",
+   "summary": "Tehran says huddle is part of broader efforts to promote regional security",
+   "link": "https://tribune.com.pk/story/2648533/r4-qatar-fms-to-explore-exit-from-us-iran-deadlock",
+   "hours_old": 16.1
+  },
+  {
+   "source": "Tribune",
+   "title": "Asif, PPP clash over Bilawal remarks",
+   "summary": "Bilawal says he was ready to embrace 'death rather than allow Sindh to be divided'",
+   "link": "https://tribune.com.pk/story/2648534/asif-ppp-clash-over-bilawal-remarks",
+   "hours_old": 16.1
+  },
+  {
+   "source": "Tribune",
+   "title": "Fuel price mechanism extended till Jan 7",
+   "summary": "Association says frequent price adjustments were causing dealers unrecoverable financial losses",
+   "link": "https://tribune.com.pk/story/2648536/fuel-price-mechanism-extended-till-jan-7",
+   "hours_old": 16.1
+  },
+  {
+   "source": "Tribune",
+   "title": "PM orders robust digital defences",
+   "summary": "Shehbaz urges protection of citizens' data, digital assets\n  Local AI system being developed to detect cyber threat",
+   "link": "https://tribune.com.pk/story/2648532/pm-orders-robust-digital-defences",
+   "hours_old": 16.1
+  },
+  {
+   "source": "Tribune",
+   "title": "200,000 stranded as snow crisis grips G-B",
+   "summary": "At least three killed as all roads to Astore remain inaccessible",
+   "link": "https://tribune.com.pk/story/2648537/200000-stranded-as-snow-crisis-grips-g-b",
+   "hours_old": 16.1
+  },
+  {
+   "source": "Tribune",
+   "title": "Cosmetics cannot cure a judiciary's crisis",
+   "summary": "Former judges question reforms built on shaken trust",
+   "link": "https://tribune.com.pk/story/2648523/cosmetics-cannot-cure-a-judiciarys-crisis",
+   "hours_old": 16.5
+  },
+  {
+   "source": "Tribune",
+   "title": "Oil industry awaits clearance of dues",
+   "summary": "Complains about exchange rate discrepancy; outstanding payments reach Rs150b",
+   "link": "https://tribune.com.pk/story/2648509/oil-industry-awaits-clearance-of-dues",
+   "hours_old": 16.7
+  },
+  {
+   "source": "Tribune",
+   "title": "Govt asked to protect Rs257tr digital payments",
+   "summary": "Sudden shutdowns of banking apps disrupt supply chains, trigger social media rumours",
+   "link": "https://tribune.com.pk/story/2648511/govt-asked-to-protect-rs257tr-digital-payments",
+   "hours_old": 16.7
+  },
+  {
+   "source": "Tribune",
+   "title": "Seafood exports up 49% to$378m in first half",
+   "summary": "Minister declares 2027 marine fisheries export year with $650m target",
+   "link": "https://tribune.com.pk/story/2648506/seafood-exports-up-49-to378m-in-first-half",
+   "hours_old": 16.7
+  },
+  {
+   "source": "Tribune",
+   "title": "Inflation rises to 10% on flour shock",
+   "summary": "Third straight monthly rise; wheat and flour prices up 55% year-on-year",
+   "link": "https://tribune.com.pk/story/2648504/inflation-rises-to-10-on-flour-shock",
+   "hours_old": 16.7
   },
   {
    "source": "Guardian World",
    "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
    "summary": "<p>Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola</p><p>The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of Ebola.</p><p>The ceasefire, described as a “humanitarian pause”, between the government and the",
    "link": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
-   "hours_old": 0.7
+   "hours_old": 17.3
   },
   {
    "source": "BBC World",
-   "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-   "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-   "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-   "hours_old": 0.8
-  },
-  {
-   "source": "Dawn",
-   "title": "President, PM hope for national unity, economic growth in new year",
-   "summary": "<p>President Asif Ali Zardari and Prime Minister Shehbaz Sharif on Friday wished a happy new year to the nation, expressing hope for national unity, cohesion and mutual understanding in 2027.</p>\n<p>President Zardari, in a message posted on X, said, “May 2027 strengthen our national unity and cohesion, bring peace, stability and prosperity to our country, and offer renewed hope and opportunities f",
-   "link": "https://www.dawn.com/news/2055202/president-pm-hope-for-national-unity-economic-growth-in-new-year",
-   "hours_old": 0.8
-  },
-  {
-   "source": "Dawn",
-   "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
-   "summary": "<p>A British ban on tobacco sales to anyone born on or after January 1, 2009, took effect on Friday, making the country the first in Europe to enforce restrictions designed to prevent successive generations from legally buying cigarettes.</p>\n<p>The Tobacco and Vapes Act, approved by lawmakers last April, effectively raises the legal age for buying tobacco by one year every year from those turning",
-   "link": "https://www.dawn.com/news/2055220/britain-becomes-first-in-europe-to-enforce-generational-tobacco-sales-ban",
-   "hours_old": 1.2
-  },
-  {
-   "source": "Dawn",
-   "title": "Saim Ayub hits record 264 not out as Kingsmen Academy post 537 in President’s Cup",
-   "summary": "<p>Pakistan opener Saim Ayub struck a record-breaking unbeaten 264 to help Kingsmen Academy pile up 537 for four against Ghani Glass in the President’s Cup One-Day tournament at the State Bank Sports Complex in Karachi on Friday.</p>\n<p>Saim faced 141 deliveries, hitting 18 fours and 20 sixes in an innings that came at a strike rate of 187.23. His score is the highest by a Pakistani batter in List",
-   "link": "https://www.dawn.com/news/2055218/saim-ayub-hits-record-264-not-out-as-kingsmen-academy-post-537-in-presidents-cup",
-   "hours_old": 1.3
-  },
-  {
-   "source": "BBC World",
-   "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-   "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
-   "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-   "hours_old": 1.4
-  },
-  {
-   "source": "Dawn",
-   "title": "Ben Stokes defends PSL’s big-money signings, says local players will eventually benefit",
-   "summary": "<p>Former England Test captain Ben Stokes has defended the Pakistan Super League’s (PSL) decision to offer <a href=\"https://www.dawn.com/news/2052266\">lucrative contracts to overseas players</a>, saying the investment could eventually translate into higher earnings for local cricketers.</p>\n<p>Speaking on the ‘<em>That’s Not Cricket’</em> podcast alongside former England team-mate Mark Wood, Stoke",
-   "link": "https://www.dawn.com/news/2055217/ben-stokes-defends-psls-big-money-signings-says-local-players-will-eventually-benefit",
-   "hours_old": 1.4
-  },
-  {
-   "source": "Dawn",
-   "title": "Pope warns against 'worship of power' in New Year homily",
-   "summary": "<p>Pope Leo warned against the “worship of power” in his New Year’s Day address on Friday, saying that neither the pursuit of dominance nor technological progress could satisfy humanity’s longing for peace and freedom.</p>\n<p>Celebrating Mass in St Peter’s Basilica, the first US pope urged people to reject arrogance and superiority and work instead to heal divisions in a world scarred by conflict.",
-   "link": "https://www.dawn.com/news/2055215/pope-warns-against-worship-of-power-in-new-year-homily",
-   "hours_old": 1.5
-  },
-  {
-   "source": "Dawn",
-   "title": "IT minister reaffirms need for 'urgent and coordinated' action against cybersecurity threats",
-   "summary": "<p>Minis­ter for Information Technology and Telecom­munication Shaza Fatima Khawaja has reaffirmed the need for “urgent and coordinated” actions against cybersecurity threats.</p>\n<p>She made the remarks while presiding over a meeting of a task force formed to tackle rising cyber threats. The committee’s <a href=\"https://www.dawn.com/news/2054678\">formation was announced</a> after the country’s ba",
-   "link": "https://www.dawn.com/news/2055209/it-minister-reaffirms-need-for-urgent-and-coordinated-action-against-cybersecurity-threats",
-   "hours_old": 2.0
-  },
-  {
-   "source": "Dawn",
-   "title": "Pakistan, India exchange lists of prisoners, nuclear facilities: FO",
-   "summary": "<p>Islamabad and New Delhi on Friday exchanged lists of their respective nuclear installations as well as prisoners in custody, <a href=\"https://www.dawn.com/news/1964473\">continuing</a> the annual practice under agreements signed between the two nations in 1988 and 2008, respectively.</p>\n<p>Under the <a class=\"link--external\" href=\"https://mofa.gov.pk/annual-exchange-of-lists-of-nuclear-installa",
-   "link": "https://www.dawn.com/news/2055213/pakistan-india-exchange-lists-of-prisoners-nuclear-facilities-fo",
-   "hours_old": 2.3
+   "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+   "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+   "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+   "hours_old": 17.7
   },
   {
    "source": "Guardian World",
-   "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
-   "summary": "<p>Hackers accessed 4,300 Australian and New Zealand customers’ details, as sleepwear brand Peter Alexander also notifies customers of website breach</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cva",
-   "link": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
-   "hours_old": 4.5
-  },
-  {
-   "source": "BBC World",
-   "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-   "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-   "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-   "hours_old": 5.3
-  },
-  {
-   "source": "Dawn",
-   "title": "2 killed, 24 injured by aerial firing during New Year's Eve in Karachi",
-   "summary": "<p>KARACHI: At least two people were killed and 24 were injured in aerial firing incidents during New Year’s Eve celebrations in the metropolis, police said on Friday.</p>\n<p>Incidents of aerial firing are a routine occurrence on occasions such as Independence Day and New Year’s Eve. Last year, 28 people were <a href=\"https://www.dawn.com/news/1964457\">wounded</a> in celebratory firing on New Year",
-   "link": "https://www.dawn.com/news/2055201/2-killed-24-injured-by-aerial-firing-during-new-years-eve-in-karachi",
-   "hours_old": 5.9
+   "title": "London offers ‘message of togetherness’ as world welcomes in new year",
+   "summary": "<p>Sadiq Khan offers apparent riposte to city’s critics in display that included ‘critical warning’ from David Attenborough</p><p>London’s annual new year fireworks display were intended to be a “powerful message of togetherness”, according to the office of its mayor, Sadiq Khan, in an apparent riposte to critics of the city including Donald Trump.</p><p>“London is for everyone. Come and see for y",
+   "link": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
+   "hours_old": 18.1
   },
   {
    "source": "Guardian World",
-   "title": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
-   "summary": "<p>Latoya Fulupualasi Tonuia, 16, and Hajj Walid Akoumi, 66, died after jetski collision at Altona Beach in Victoria</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p>",
-   "link": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb",
-   "hours_old": 6.0
+   "title": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
+   "summary": "<p>Survivors, relatives and emergency workers attend ceremony marking a year since blaze that killed 41 people</p><p>Switzerland’s president has told survivors and bereaved families they have a “right to justice” at a ceremony marking the first anniversary of a new year fire that swept through a crowded ski resort bar, killing 41 mainly young partygoers.</p><p>As a criminal investigation into the ",
+   "link": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
+   "hours_old": 19.3
   },
   {
    "source": "Guardian World",
-   "title": "NSW woman accused of siphoning $1.1m from elderly friend’s bank accounts",
-   "summary": "<p>Karen Maree Richardson, 56, who was allegedly entrusted to pay old friend’s bills, charged with 18 counts of fraud and denied bail</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily new",
-   "link": "https://www.theguardian.com/australia-news/2027/jan/01/nsw-woman-accused-of-siphoning-11m-from-elderly-friends-bank-accounts",
-   "hours_old": 6.6
+   "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+   "summary": "<p>Army reports local attacks across frontline as Zelenskyy praises Ukrainian resolve despite ‘betrayal’ by ‘some people’</p><p>Russia has violated a new year ceasefire and killed six people, Ukraine has said, as Volodymyr Zelenskyy praised his country’s resolve in the face of Russian aggression and <a href=\"https://www.president.gov.ua/en/news/novorichne-privitannya-prezidenta-ukrayini-volodimira",
+   "link": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+   "hours_old": 19.6
   },
   {
    "source": "Guardian World",
-   "title": "One Nation’s NSW leader is opposing datacentres. That could put him at odds with Gina Rinehart",
-   "summary": "<p>Mike Newman says party would prevent datacentres being built near homes or on prime farmland if it won government at March state election</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">da",
-   "link": "https://www.theguardian.com/australia-news/2027/jan/01/one-nation-leader-nsw-opposing-datacentres-at-odds-gina-rinehart-ntwnfb",
-   "hours_old": 6.7
-  },
-  {
-   "source": "Tribune",
-   "title": "Iran to host foreign ministers of Pakistan and five other regional countries in ‘coming days’: Baghaei",
-   "summary": "Says the visiting officials and senior Iranian officials have also planned bilateral meetings on the sidelines",
-   "link": "https://tribune.com.pk/story/2648426/iran-to-host-foreign-ministers-of-pakistan-and-five-other-regional-countries-in-coming-days-baqaei",
-   "hours_old": 7.1
-  },
-  {
-   "source": "BBC World",
-   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-   "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-   "hours_old": 7.3
-  },
-  {
-   "source": "Tribune",
-   "title": "Pakistan, India exchange lists of nuclear installations, facilities: MoFA",
-   "summary": "Ministry says Islamabad, New Delhi also exchange prisoners' lists; Pakistan seeks release of 85 nationals",
-   "link": "https://tribune.com.pk/story/2648420/pakistan-india-exchange-lists-of-nuclear-installations-facilities-mofa",
-   "hours_old": 8.3
-  },
-  {
-   "source": "Tribune",
-   "title": "DG ISPR warns Afghanistan of 'retribution' for harbouring terrorists",
-   "summary": "Military spokesperson urges Kabul to honour global obligations",
-   "link": "https://tribune.com.pk/story/2648418/dg-ispr-warns-afghanistan-of-retribution-for-harbouring-terrorists",
-   "hours_old": 8.4
-  },
-  {
-   "source": "Tribune",
-   "title": "President Zardari, PM Shehbaz call for national unity, peace and prosperity in New Year messages",
-   "summary": "Both highlight Pakistan's diplomatic achievements, reaffirm solidarity with Kashmiris, Palestinians",
-   "link": "https://tribune.com.pk/story/2648417/president-zardari-pm-shehbaz-call-for-national-unity-peace-and-prosperity-in-new-year-messages",
-   "hours_old": 8.5
-  },
-  {
-   "source": "BBC World",
-   "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-   "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-   "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-   "hours_old": 8.6
-  },
-  {
-   "source": "BBC World",
-   "title": "California's Rose Parade postponed for first time ever over relentless storm",
-   "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-   "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-   "hours_old": 8.8
-  },
-  {
-   "source": "Dawn",
-   "title": "Iran ready for war as Trump weighs fresh strikes",
-   "summary": "<p>• Araghchi says armed forces are ‘loaded and locked’ for confrontation, warns of wider regional fallout<br />• Iranian army reports strikes on 13 vessels in Strait of Hormuz</p>\n<p>MINAB: Iran’s foreign minister on Thursday warned that Tehran was “loaded and locked” after reports that US President Donald Trump was considering a fresh wave of attacks against the country, saying its armed forces ",
-   "link": "https://www.dawn.com/news/2055145/iran-ready-for-war-as-trump-weighs-fresh-strikes",
-   "hours_old": 9.2
-  },
-  {
-   "source": "Tribune",
-   "title": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa",
-   "summary": "Houthi rebels' attacks kill or injure over 1,000 civilians in Yemen’s Taiz over nearly 5 months",
-   "link": "https://tribune.com.pk/story/2648409/houthi-rebels-attacks-kill-or-injure-over-1000-civilians-in-yemens-taiz-over-nearly-5-months",
-   "hours_old": 9.7
-  },
-  {
-   "source": "Tribune",
-   "title": "Security forces kill two terrorists in Balochistan operation: state media",
-   "summary": "Sources say large cache of weapons, ammunition recovered from terrorists",
-   "link": "https://tribune.com.pk/story/2648405/security-forces-kill-two-terrorists-in-balochistan-operation-state-media",
-   "hours_old": 10.2
-  },
-  {
-   "source": "BBC World",
-   "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-   "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
-   "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-   "hours_old": 10.3
+   "title": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
+   "summary": "<p>Former president gives first message since US strikes, as Donald Trump predicts Castros will leave island</p><p>Raúl Castro has expressed confidence that Cubans can “overcome all obstacles” in his first public statement since the US <a href=\"https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes\">military strikes </a>on Havana.</p><p>The former pr",
+   "link": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
+   "hours_old": 19.7
   },
   {
    "source": "Guardian World",
-   "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
-   "summary": "<p>Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’</p><p>Donald Trump has directed his administration to identify people or organizations whose support for the Cuban government could be prosecuted under a rarely used 1950s law that targeted the Communist party, and that free speech experts say is a blatant violation of the fi",
-   "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
-   "hours_old": 10.4
-  },
-  {
-   "source": "Dawn",
-   "title": "Probe ordered into newborn’s death in ‘rat attack’ at Khairpur hospital",
-   "summary": "<p>SUKKUR: An inquiry into the death of a newborn at the Lady Willingdon Hospital, Khairpur, was initiated on Thursday after the parents and relatives of the baby alleged that the infant was bitten to death by rats in the hospital’s Neonatal Intensive Care Unit (NICU) on Tuesday (Dec 29).</p>\n<p>The probe was ordered by the Khairpur Medical College (Civil) Hospital’s medical superintendent on a di",
-   "link": "https://www.dawn.com/news/2055094/probe-ordered-into-newborns-death-in-rat-attack-at-khairpur-hospital",
-   "hours_old": 10.5
-  },
-  {
-   "source": "Tribune",
-   "title": "Iran says 2 oil tankers caught fire after striking naval mine in Strait of Hormuz",
-   "summary": "2 Indian seafarers missing after Liberia-flagged tanker attacked near Strait of Hormuz",
-   "link": "https://tribune.com.pk/story/2648403/2-indian-seafarers-missing-after-liberia-flagged-tanker-attacked-near-strait-of-hormuz",
-   "hours_old": 10.9
+   "title": "Manhunt under way in WA after woman dies and another hospitalised following alleged attack",
+   "summary": "<p>Western Australian police are searching for Tristan Lemuel Archer, 37, in the Wagin and Dumbleyung area south of Perth</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a",
+   "link": "https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb",
+   "hours_old": 22.2
   },
   {
    "source": "Guardian World",
-   "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-   "summary": "<p>However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports</p><p>⁠<a href=\"https://www.theguardian.com/us-news/donaldtrump\">Donald Trump</a> has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with <a href=\"https://www.theguardian.com/worl",
-   "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-   "hours_old": 12.1
-  },
-  {
-   "source": "Dawn",
-   "title": "Petrol price raised by Rs2 per litre, diesel rate cut by Rs2",
-   "summary": "<div class=\"raw-html-embed-wrapper\" style=\"width: 100%;\">\n<div class=\"fpw-root\"><div class=\"fpw-header\"><div class=\"fpw-title\"></div><div class=\"fpw-sub\">&amp;</div></div><div class=\"fpw-legend\"><span class=\"fpw-li\"><span class=\"fpw-dot fpw-dot--navy\"></span></span><span class=\"fpw-li\"><span class=\"fpw-dot fpw-dot--red fpw-dot--dash\"></span></span><span class=\"fpw-li\"><span class=\"fpw-dot fpw-dot-",
-   "link": "https://www.dawn.com/news/2055008/petrol-price-raised-by-rs2-per-litre-diesel-rate-cut-by-rs2",
-   "hours_old": 13.8
-  },
-  {
-   "source": "BBC World",
-   "title": "'The toughest year for Cubans' - BBC reports from Havana",
-   "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-   "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-   "hours_old": 14.3
-  },
-  {
-   "source": "Tribune",
-   "title": "Pakistan punches above weight amid crisis",
-   "summary": "Global peacemaker role contrasts sharply with regional tensions",
-   "link": "https://tribune.com.pk/story/2648392/pakistan-punches-above-weight-amid-crisis",
-   "hours_old": 14.6
-  },
-  {
-   "source": "Tribune",
-   "title": "PM Shehbaz pledges Rs50b merit scholarship fund",
-   "summary": "Bano Shaheen launch backs local and foreign study",
-   "link": "https://tribune.com.pk/story/2648389/shehbaz-pledges-rs50b-merit-scholarship-fund",
-   "hours_old": 14.6
-  },
-  {
-   "source": "Guardian World",
-   "title": "Trump says US working to get stranded Americans out of Cuba",
-   "summary": "<p>Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety</p><p><a href=\"https://www.theguardian.com/us-news/donaldtrump\">Donald Trump</a> has said his administration is working to get Americans stranded in <a href=\"https://www.theguardian.com/world/cuba\">Cuba</a> out of the country, after commercial flights to the island nation were disru",
-   "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
-   "hours_old": 15.0
-  },
-  {
-   "source": "BBC World",
-   "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-   "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "hours_old": 15.2
-  },
-  {
-   "source": "Tribune",
-   "title": "SC orders fresh inquiry into staff dismissal",
-   "summary": "Says 17 LG workers were denied right to defend",
-   "link": "https://tribune.com.pk/story/2648381/sc-orders-fresh-inquiry-into-staff-dismissal",
-   "hours_old": 16.5
-  },
-  {
-   "source": "Tribune",
-   "title": "Pak rejects baseless Indian terror report",
-   "summary": "FO statement urges India to 'look inwards' and undertake serious introspection of its own record",
-   "link": "https://tribune.com.pk/story/2648386/pak-rejects-baseless-indian-terror-report",
-   "hours_old": 16.5
-  },
-  {
-   "source": "Guardian World",
-   "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
-   "summary": "<p>Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists</p><p>Authorities in <a href=\"https://www.theguardian.com/world/cuba\">Cuba</a> have released a prominent political activist whose arrest earlier this week sparked fears of an intensified crackdown on dissidents.</p><p>Manuel Cuesta Morúa, 64, was fined and released under house arrest, the",
-   "link": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
-   "hours_old": 17.1
-  },
-  {
-   "source": "Tribune",
-   "title": "Snow, selfies and social media",
-   "summary": "Viral winter videos are driving tourism across Pakistan's popular hill resorts",
-   "link": "https://tribune.com.pk/story/2648372/snow-selfies-and-social-media-2",
-   "hours_old": 17.2
-  },
-  {
-   "source": "BBC World",
-   "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-   "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
-   "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-   "hours_old": 18.3
-  },
-  {
-   "source": "Guardian World",
-   "title": "China accused of crackdown on unofficial Christian groups in 2026",
-   "summary": "<p>Guardian review of data from church and rights groups reveals raids and arrests across the country</p><p>China has been accused by rights organisations and churches of steadily pursuing a crackdown on unregistered Christian groups throughout 2026, with services raided and dozens of people reportedly detained.</p><p>As early as 6 January, Early Rain Covenant Church in south-western Sichuan provi",
-   "link": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests",
-   "hours_old": 21.2
-  },
-  {
-   "source": "Guardian World",
-   "title": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
-   "summary": "<p>Cabinet papers reveal Howard government lobbied the UN for Australia to lead military and policing operations during political crisis, despite opposition from Timor-Leste leaders</p><ul><li><p><a href=\"https://www.theguardian.com/us-news/2027/jan/01/nick-minchin-911-attacks-pentagon-crash-comments-ntwnfb\">Cabinet papers: Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ a",
-   "link": "https://www.theguardian.com/australia-news/2027/jan/01/john-howard-australia-timor-leste-security-mission",
-   "hours_old": 22.4
-  },
-  {
-   "source": "BBC World",
-   "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-   "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-   "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-   "hours_old": 22.9
+   "title": "The linguistic finesse of a sentence that changed Irish and UK history for ever",
+   "summary": "<p>New book highlights intense diplomacy and personalities behind declaration that drew line under Troubles</p><p>The sentence had 52 words, with numerous sub-clauses, and is now largely forgotten despite saving lives and reshaping the history of <a href=\"https://www.theguardian.com/world/ireland\">Ireland </a>and the United Kingdom.</p><p>It was tucked into the <a href=\"https://johnmajorarchive.or",
+   "link": "https://www.theguardian.com/uk-news/2027/jan/01/linguistic-finesse-sentence-that-changed-irish-uk-history-for-ever",
+   "hours_old": 23.1
   }
  ],
  "warnings": []
